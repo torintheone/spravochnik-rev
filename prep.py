@@ -2,7 +2,7 @@
 import json,re,sys,shutil,pathlib
 R=pathlib.Path(__file__).parent; F=pathlib.Path(sys.argv[1]); O=R/'build/assets'
 shutil.rmtree(O,ignore_errors=True); O.mkdir(parents=True)
-HEAD="<script>try{var t=parent.document.documentElement.dataset.theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>"
+HEAD="<script>try{var t=parent.document.documentElement.dataset.theme;if(t)document.documentElement.dataset.theme=t}catch(e){}\nif(!parent.Android)addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^=http]');if(a){a.target='_blank';a.rel='noopener'}},true)</script>"
 for p in sorted((R/'input').glob('*.html')):
     s=p.read_text('utf-8')
     s,n=re.subn(r'<link rel="stylesheet" href="https://fonts\.googleapis[^>]*>','<link rel="stylesheet" href="fonts.css">'+HEAD,s); assert n==1,p
