@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>Справочник РЭВ</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#15181d;--mut:#59616c;--line:#d9dde2;--soft:#f3f4f6;--a:#0b7a4b;--b:#c8102e;--c:#1546a0}
+:root[data-theme=dark]{color-scheme:dark;--bg:#101216;--ink:#eceef1;--mut:#a5adb8;--line:#30353d;--soft:#1a1d23;--a:#4fd19a;--b:#ff6b7d;--c:#86aeff}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "IBM Plex Sans",system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--c);outline-offset:-3px}
+[hidden]{display:none!important}
+#home{flex:1;overflow-y:auto}
+.in{max-width:640px;min-height:100%;margin:auto;padding:36px 20px 24px;display:flex;flex-direction:column}
+h1{font-size:34px;line-height:1.1;letter-spacing:-.015em;margin:0 0 8px}
+.in>p{margin:0 0 26px;color:var(--mut)}
+.go{display:grid;grid-template-columns:60px 1fr 20px;gap:16px;align-items:center;width:100%;text-align:start;padding:22px 0;border-top:1px solid var(--line)}
+.go:last-of-type{border-bottom:1px solid var(--line)}
+.go:active{background:var(--soft)}
+.go svg{width:60px;height:60px;display:block}
+.go b{display:block;font-size:21px;line-height:1.2;margin-bottom:4px}
+.go span{color:var(--mut);font-size:15px;display:block}
+.go .ch{width:20px;height:20px;color:var(--mut)}
+.th{margin-top:auto;padding-top:28px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--mut);font-size:15px}
+.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{min-height:44px;padding:0 13px}
+.seg [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#view{flex:1;position:relative}
+iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:var(--bg)}
+#tabs{flex:none;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);background:var(--bg)}
+#tabs button{min-height:56px;padding:6px 2px;font-size:12.5px;font-weight:500;color:var(--mut);display:grid;justify-items:center;align-content:center;gap:2px}
+#tabs svg{width:24px;height:24px}
+#tabs [aria-current=page]{color:var(--ink);font-weight:700;box-shadow:inset 0 3px var(--ink)}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="i-pokazaniya" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M7.8 12.4l2.9 2.9 5.6-6.2"/></g>
+<g id="i-oslozhneniya" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.6L21.2 20H2.8z"/><path d="M12 9.6v4.6M12 17v.1"/></g>
+<g id="i-vsuzi" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 6.4c3.6 0 5.2 2.4 5 5.2-.2 3-2.400 4.600-5 4.600s-4.400-2-4.400-4.800S9.200 6.400 12 6.400z"/><circle cx="11.500" cy="11.500" r="1.300" fill="currentColor" stroke="none"/></g>
+<g id="i-home" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.500 11.500L12 4l8.500 7.500M6 9.800V20h12V9.800"/></g>
+</defs></svg>
+<main id="home"><div class="in">
+<h1>Справочник РЭВ</h1><p>Выберите раздел</p>
+<button class="go" data-go="pokazaniya"><svg viewBox="0 0 24 24" style="color:var(--a)"><use href="#i-pokazaniya"/></svg><div><b>Показания</b><span>Кому показано вмешательство: рекомендации, маршруты, шкалы</span></div><svg class="ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+<button class="go" data-go="oslozhneniya"><svg viewBox="0 0 24 24" style="color:var(--b)"><use href="#i-oslozhneniya"/></svg><div><b>Осложнения</b><span>Как распознать, что делать сразу и дальше, дозы, чек-лист</span></div><svg class="ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+<button class="go" data-go="vsuzi"><svg viewBox="0 0 24 24" style="color:var(--c)"><use href="#i-vsuzi"/></svg><div><b>ВСУЗИ</b><span>Коронарные артерии и артерии ног: пороги и калькуляторы</span></div><svg class="ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+<div class="th"><span id="thl">Оформление</span><div class="seg" role="group" aria-labelledby="thl"><button data-th="auto">Авто</button><button data-th="light">Светлое</button><button data-th="dark">Тёмное</button></div></div>
+</div></main>
+<div id="view" hidden></div>
+<nav id="tabs" aria-label="Разделы приложения" hidden>
+<button data-go=""><svg viewBox="0 0 24 24"><use href="#i-home"/></svg>Главная</button>
+<button data-go="pokazaniya"><svg viewBox="0 0 24 24"><use href="#i-pokazaniya"/></svg>Показания</button>
+<button data-go="oslozhneniya"><svg viewBox="0 0 24 24"><use href="#i-oslozhneniya"/></svg>Осложнения</button>
+<button data-go="vsuzi"><svg viewBox="0 0 24 24"><use href="#i-vsuzi"/></svg>ВСУЗИ</button>
+</nav>
+<script>
+const $=s=>document.querySelector(s),A=window.Android,frames={},mq=matchMedia('(prefers-color-scheme:dark)');
+const NAMES={pokazaniya:'Показания',oslozhneniya:'Осложнения',vsuzi:'ВСУЗИ'};
+let cur='';
+const pref=()=>{try{return localStorage.getItem('app-theme')||'auto'}catch(e){return 'auto'}};
+const theme=()=>{const p=pref();return p!='auto'?p:(A?A.sysDark():mq.matches)?'dark':'light'};
+const paint=f=>{try{f.contentDocument.documentElement.dataset.theme=theme()}catch(e){}};
+function applyTheme(){const t=theme();document.documentElement.dataset.theme=t;Object.values(frames).forEach(paint);
+ document.querySelectorAll('[data-th]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.th==pref()));if(A)A.theme(t=='dark')}
+// Раздел загружается при первом открытии и дальше живёт в памяти: место и введённые числа сохраняются.
+function show(id){cur=id;
+ if(id&&!frames[id]){const f=document.createElement('iframe');f.title=NAMES[id];f.onload=()=>paint(f);f.src=id+'.html';frames[id]=f;$('#view').append(f)}
+ for(const k in frames)frames[k].style.visibility=k==id?'visible':'hidden';
+ $('#home').hidden=!!id;$('#view').hidden=!id;$('#tabs').hidden=!id;
+ document.querySelectorAll('#tabs button').forEach(b=>b.dataset.go==id?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
+ if(A)A.place(!!id)}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if('go' in b.dataset)show(b.dataset.go);
+ else if(b.dataset.th){try{localStorage.setItem('app-theme',b.dataset.th)}catch(x){}applyTheme()}});
+mq.addEventListener&&mq.addEventListener('change',applyTheme);
+// Пока открыта клавиатура, нижнее меню убираем, чтобы не съедало экран.
+let full=innerHeight,wide=innerWidth;
+addEventListener('resize',()=>{if(innerWidth!=wide){wide=innerWidth;full=innerHeight}full=Math.max(full,innerHeight);$('#tabs').hidden=!cur||full-innerHeight>150});
+applyTheme();show('');
+</script></body></html>

@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>Осложнения РЭВ</title>
+<meta name="claude:search" content="Интерактивный справочник осложнений эндоваскулярных вмешательств на русском языке: как распознать, что делать сразу и дальше. Российские рекомендации и рекомендации Европы и США стоят в двух отдельных панелях. Есть схема сосудов, подбор по признаку, поиск, калькуляторы доз, чек-лист и список исправлений.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101216);--ink:light-dark(#15181d,#eceef1);--mut:light-dark(#59616c,#a5adb8);--line:light-dark(#d9dde2,#30353d);--soft:light-dark(#f3f4f6,#1a1d23);--ru:light-dark(#c8102e,#ff6b7d);--eu:light-dark(#1546a0,#86aeff);--y:light-dark(#0b7a4b,#4fd19a);--m:light-dark(#9a5b00,#f0b455);--n:light-dark(#b3122b,#ff7a8a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1280px;margin:auto;padding-inline:max(16px,3vw)}
+h1{font-size:clamp(30px,4.4vw,46px);line-height:1.08;margin:0 0 12px;font-weight:700;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:26px;line-height:1.2;margin:0 0 6px}h3{font-size:18px;margin:0}p{margin:0 0 10px;max-width:70ch}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--eu);outline-offset:2px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:32px;align-items:center;padding-block:28px 20px}
+.hero svg{width:100%;height:auto;display:block}
+.nd{cursor:pointer}.nd text{font-size:14.5px;font-weight:600;fill:var(--ink)}.nd circle{fill:var(--bg);stroke-width:4}.nd:hover circle,.nd:focus circle{fill:currentColor}.nd:focus{outline:none}
+.nd small{color:var(--mut)}
+.key{display:flex;flex-wrap:wrap;gap:8px 16px;margin:16px 0 0;padding:0;list-style:none;font-size:14px}
+.warn{border-top:3px solid var(--ink);padding-top:10px;font-size:14px;color:var(--mut);margin-top:18px}
+nav{position:sticky;top:0;background:var(--bg);border-block:1px solid var(--line);z-index:5}
+nav .w{display:flex;gap:4px;overflow-x:auto}
+nav button{flex:none;border:0;background:none;min-height:48px;padding:0 14px;font-weight:600;border-bottom:4px solid transparent;color:var(--mut)}
+nav button[aria-current=page]{color:var(--ink);border-color:var(--ink)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;padding-block:16px;align-items:center}
+.bar input{flex:1 1 240px;min-height:46px;border:2px solid var(--ink);border-radius:6px;padding:0 14px;background:var(--bg);font-size:16px}
+.seg{display:flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.seg button{border:0;background:none;min-height:44px;padding:0 13px;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.lay{display:grid;grid-template-columns:240px minmax(0,1fr);gap:28px;padding-bottom:60px}
+.side{align-self:start;position:sticky;top:64px;display:grid;gap:2px}
+.side button{display:flex;justify-content:space-between;gap:8px;text-align:start;border:0;background:none;padding:9px 10px;border-radius:6px;font-size:15px;line-height:1.3;min-height:44px;align-items:center}
+.side button span{color:var(--mut);font-variant-numeric:tabular-nums}
+.side button[aria-pressed=true]{background:var(--ink);color:var(--bg)}.side button[aria-pressed=true] span{color:inherit}
+.sec{margin:22px 0 8px;font-size:22px}.sec:first-child{margin-top:4px}
+details.t{border-top:1px solid var(--line);scroll-margin-top:64px}details.t:last-child{border-bottom:1px solid var(--line)}
+details.t>summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;padding:13px 0;min-height:48px;font-weight:600;font-size:17px}
+summary::-webkit-details-marker{display:none}
+details.t>summary::before{content:"+";font-weight:400;font-size:24px;line-height:1;width:18px;color:var(--mut)}details.t[open]>summary::before{content:"−"}
+.cnt{margin-left:auto;font-size:13px;font-weight:400;color:var(--mut)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding-bottom:14px}
+.two.one{grid-template-columns:minmax(0,1fr)}
+.pan h4{margin:0 0 4px;padding-bottom:6px;border-bottom:3px solid;font-size:15px}.pan.R h4{color:var(--ru)}.pan.E h4{color:var(--eu)}
+.r{padding:9px 0;border-bottom:1px solid var(--line)}.r:last-child{border:0}
+.r p{margin:4px 0 2px;font-size:15.5px;line-height:1.42}
+.r footer{font-size:13px;color:var(--mut)}.r footer b{color:var(--ink);font-weight:600}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border-radius:4px;line-height:1.5}
+.y{background:var(--y);color:var(--bg)}.m{background:var(--m);color:var(--bg)}.n{color:var(--n);box-shadow:inset 0 0 0 1.5px var(--n)}.i{background:var(--soft);color:var(--mut)}
+.f{font-size:13px;margin-left:6px;color:var(--mut)}.f.x{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.note{background:var(--soft);padding:10px 14px;border-radius:6px;font-size:15px;margin:0 0 12px;max-width:none}
+.note b{display:block}
+.empty{padding:30px 0;color:var(--mut)}
+.view{padding-block:26px 60px}
+.rt{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:8px;margin:14px 0 24px}
+.rt button,.ans button{border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:12px 14px;text-align:start;min-height:48px;font-weight:500}
+.rt button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.path{display:grid;gap:0;max-width:860px}
+.st{border-left:4px solid var(--ink);padding:0 0 20px 20px;position:relative}.st::before{content:"";position:absolute;left:-10px;top:4px;width:10px;height:10px;border:3px solid var(--ink);background:var(--bg);border-radius:50%}
+.st.end{border-color:transparent}
+.ans{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.ans button:hover,.rt button:hover{border-color:var(--ink)}
+.ans button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.lk{border:0;background:none;padding:0;text-decoration:underline;text-underline-offset:3px;min-height:44px;font-weight:600}
+.sc{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,370px),1fr));gap:32px 36px;margin-top:18px;align-items:start}
+.sc section{border-top:3px solid var(--ink);padding-top:10px}
+.sc label{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,150px);gap:10px;align-items:center;padding:5px 0;font-size:15px;border-bottom:1px solid var(--line)}
+.sc label:has(select.wide){grid-template-columns:minmax(0,1fr)}.sc select,.sc input[type=number]{min-height:44px;width:100%;border:1px solid var(--line);border-radius:6px;background:var(--bg);padding:0 8px;font-size:16px}
+.out{background:var(--soft);border-radius:6px;padding:10px 14px;margin-top:10px}.out strong{font-size:24px;display:block}
+.au{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:10px 44px;margin:12px 0 34px;padding:0;list-style:none}
+.au li{border-top:1px solid var(--line);padding:12px 0;font-size:15.5px}.au b{display:block}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:440px;margin:auto}.lay{grid-template-columns:minmax(0,1fr);gap:8px}.side{position:static;display:flex;overflow-x:auto;padding-bottom:8px}.side button{flex:none;border:1px solid var(--line)}}
+@media(max-width:640px){.two{grid-template-columns:minmax(0,1fr)}.cnt{margin-left:30px;width:100%}}
+
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ask{margin-top:18px}.ask h2{font-size:18px}
+.sg{display:flex;flex-wrap:wrap;gap:8px}.sg button{border:1px solid var(--line);background:var(--bg);border-radius:6px;min-height:44px;padding:8px 13px;font-size:15px;text-align:start}
+.sg button:hover{border-color:var(--ink)}.sg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.u1{background:var(--ru);color:var(--bg)}.u2{background:var(--m);color:var(--bg)}.u3{background:var(--soft);color:var(--mut)}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin:2px 0 14px}
+.flow section{background:var(--soft);border-radius:6px;padding:12px 14px;position:relative}
+.flow section.go{background:var(--ink);color:var(--bg)}
+.flow section+section::before{content:"";position:absolute;left:-19px;top:20px;border:7px solid transparent;border-left:9px solid var(--ink)}
+.flow h4,.no h4,.sub{margin:0 0 6px;font-size:15px}
+.flow ul,.flow ol,.no ul{margin:0;padding-left:20px;font-size:15.5px;line-height:1.42}.flow li,.no li{margin:0 0 5px}
+.no{border:2px solid var(--n);border-radius:6px;padding:10px 14px;margin:0 0 14px}.no h4{color:var(--n)}
+.sub{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:0 0 14px}td{border-top:1px solid var(--line);padding:7px 10px 7px 0;vertical-align:top}td:first-child{font-weight:600}tr:last-child td{border-bottom:1px solid var(--line)}
+.r a{color:inherit}.none{font-size:15px;color:var(--mut);padding:9px 0;margin:0}
+.steps{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px}
+.steps li{border-top:4px solid var(--ink);padding-top:8px;font-size:14.5px;line-height:1.4;position:relative}.steps li+li::before{content:"";position:absolute;left:-15px;top:-9px;border:7px solid transparent;border-left:9px solid var(--ink)}.steps b{display:block;font-size:16px}
+.alg{padding-block:4px 26px}
+.ck{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line);min-height:44px;cursor:pointer}.ck input{width:22px;height:22px;flex:none;margin:1px 0;accent-color:var(--ink)}
+.btn{border:1px solid var(--ink);background:var(--bg);border-radius:6px;min-height:44px;padding:0 16px;font-weight:600}
+.au a{color:var(--eu)}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps li:nth-child(odd)::before{display:none}}
+@media(max-width:760px){.flow{grid-template-columns:minmax(0,1fr);gap:20px}.flow section+section::before{left:16px;top:-15px;border:8px solid transparent;border-top:9px solid var(--ink)}}
+</style></head><body>
+<header class="w hero"><div>
+<h1>Осложнения эндо&shy;васкулярных вмешательств: что делать</h1>
+<p>Выберите, что случилось, или нажмите на бассейн на схеме. В каждой карточке: распознать, сразу, дальше, чего не делать, затем российские рекомендации отдельно и европейские и американские отдельно.</p>
+<div class="ask"><h2>Что вы видите?</h2><div class="sg" id="sigs"></div></div>
+<p class="warn">Проверено 24 декабря 2026 г. Схема «Распознать, Сразу, Дальше» составлена по практике и обзорам и класса рекомендаций не имеет. Классы указаны только в панелях, у каждой строки есть источник; часть источников открыта в копиях или кратких изложениях. Не заменяет протокол отделения.</p>
+</div><div id="map"></div></header>
+<section class="w alg" aria-label="Общий алгоритм"><h2>При любом осложнении: сначала пациент, потом причина</h2>
+<ol class="steps"><li><b>Стоп</b>Остановиться. Не терять проводник и доступ.</li><li><b>Стабилизировать</b>АД, ЧСС, ритм, сатурация, инфузия, кислород.</li><li><b>Позвать</b>Второй оператор, анестезиолог, хирург.</li><li><b>Найти причину</b>Ангиография, ЭхоКГ, УЗИ доступа, ЭКГ, ACT.</li><li><b>Устранить</b>Баллон, стент-графт, аспирация, спираль, дренаж. Не удалось: сразу хирург.</li><li><b>Записать</b>Время, препараты, устройства, разбор случая.</li></ol>
+<p class="note" style="margin-top:18px"><b>Гипотония без явной причины</b>Пока не доказано иное, это кровотечение (в том числе забрюшинное), тампонада, анафилаксия, вагусная реакция, ишемия или аритмия. ЭхоКГ, осмотр доступа и ЭКГ сделать сразу.</p></section>
+<nav aria-label="Разделы справочника"><div class="w" id="tabs"></div></nav>
+<main class="w" id="main"></main>
+<script>{
+// Источники: [название, ссылка, регион, открывал ли я текст]
+const SRC={
+ana:["КР Минздрава «Анафилактический шок», 2025, ID 263_2","https://rulaws.ru/acts/Klinicheskie-rekomendatsii-solt-bufadbea/","ru",1],
+stemi:["КР «ОИМ с подъёмом сегмента ST», 2024. РКЖ 6306","https://russjcardiol.elpub.ru/jour/article/view/6306","ru",1],
+nste:["КР «ОКС без подъёма сегмента ST», 2024. РКЖ 2025;30(5):6319","https://russjcardiol.elpub.ru/jour/article/view/6319","ru",1],
+ali:["КР Минздрава «Острая ишемия конечностей», 2025, ID 1006_1","https://pravo.ppt.ru/klinicheskie-rekomendatsii/323714","ru",1],
+aba:["Аневризмы брюшной аорты: рекомендации российских экспертов, 2024. Ангиология и сосудистая хирургия, т. 30, № 3","https://angiolsurgery.org/library/recommendations/2024/aneurysms.pdf","ru",1],
+car:["КР «Закупорка и стеноз сонной артерии», 2016, ID КР61 (старая редакция)","https://medi.ru/klinicheskie-rekomendatsii/zakuporka-i-stenoz-sonnoj-arterii_14363/","ru",1],
+cas24:["Рекомендации по стенозу сонных артерий, 2024 (разделы о лечении в открытой копии не читаются)","https://angiolsurgery.org/library/recommendations/2024/occlusion.pdf","ru",1],
+ins:["КР «Ишемический инсульт и ТИА», редакция 2022 (в действующей 814_1 не сверено)","https://evidence-neurology.ru/content/downloadfiles/13/kr-po-ii-i-tia_2022_finalnii-v_ru_1650370148.pdf","ru",1],
+far:["Методические рекомендации: системная токсичность местных анестетиков","https://rjraap.com/1993-6508/article/download/42838/28853","ru",1],
+vysh:["Вышлов Е.В. и соавт. Эпинефрин при рефрактерном no-reflow. Кардиология 2024;64(6)","https://cardio.elpub.ru/jour/article/download/2493/1722","ru",1],
+asru:["КР Минздрава «Аортальный стеноз»","https://pravo.ppt.ru/klinicheskie-rekomendatsii/322739","ru",1],
+rad25:["Ложная аневризма после лучевого доступа: клинический случай, 2025","https://journals.eco-vector.com/pavlovj/article/download/252747/193338","ru",1],
+pci:["Attachaipanich T. и соавт. Осложнения ЧКВ: практический подход. Front Cardiovasc Med 2026;13:1760313 (США, обзор)","https://pmc.ncbi.nlm.nih.gov/articles/PMC12916719","us",1],
+jic:["Update on coronary complications of PCI. J Invasive Cardiol (США, обзор)","https://hmpgloballearningnetwork.com/site/jic/original-contribution/update-diagnosis-and-treatment-coronary-complications-percutaneous","us",1],
+scai:["SCAI: ведение дистальной перфорации коронарной артерии","https://scai.org/management-distal-coronary-artery-perforation","us",1],
+eij:["EuroIntervention, Tools & Techniques: перфорация коронарной артерии, 2014","https://eurointervention.pcronline.com/doi/10.4244/EIJV10I5A111","eu",1],
+rota:["Европейский консенсус по ротационной атерэктомии. EuroIntervention 2015","https://eurointervention.pcronline.com/article/european-expert-consensus-on-rotational-atherectomy","eu",1],
+bern:["Bernat I. и соавт. Профилактика окклюзии лучевой артерии. JACC Cardiovasc Interv 2019;12(22):2235–46 (международный консенсус)","https://keele-repository.worktribe.com/OutputFile/462357","us",1],
+bjc:["Sadler M., Lawson C. Ошибки лучевого доступа. Br J Cardiol 2023 (обзор)","https://pmc.ncbi.nlm.nih.gov/articles/PMC11321462","eu",1],
+usc:["Сосудистые осложнения лучевого доступа. US Cardiology Review (обзор)","https://www.uscjournal.com/articles/vascular-complications-transradial-access-cardiac-catheterization","us",1],
+psa:["ACC: Postcatheterization Femoral Pseudoaneurysms, 2019","https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2019/06/04/10/26/postcatheterization-femoral-pseudoaneurysms","us",1],
+esur:["ESUR: постконтрастное ОПП, часть 2. Eur Radiol 2018;28:2856–2869","https://pmc.ncbi.nlm.nih.gov/articles/PMC5986837/","eu",1],
+esur25:["ESUR 2025: профилактика повторных реакций на контраст","https://pmc.ncbi.nlm.nih.gov/articles/PMC12559128/","eu",1],
+rcuk:["Resuscitation Council UK: анафилаксия, 2021 (обзор изменений)","https://pmc.ncbi.nlm.nih.gov/articles/PMC9345203","eu",1],
+esvsa:["ESVS 2024: аневризмы брюшной аорты и подвздошных артерий","https://arts.units.it/bitstream/11368/3098740/1/PIIS1078588423008894.pdf","eu",1],
+esvst:["ESVS 2026: нисходящая грудная и торакоабдоминальная аорта","https://orbi.uliege.be/bitstream/2268/340873/1/A.%20Wanhalhen_Eur%20society%20for%20Vasc%20Surgery%20%282026%29.pdf","eu",1],
+esvsl:["ESVS 2020: острая ишемия конечности","https://core.ac.uk/download/401692372.pdf","eu",1],
+esvsc:["ESVS 2023: атеросклероз сонных и позвоночных артерий","https://www.portailvasculaire.fr/sites/default/files/docs/2023_esvs_guidelines_arteriopathies_cervico-encephaliques_0.pdf","eu",1],
+aha:["AHA/ASA 2026: острый ишемический инсульт","https://professional.heart.org/en/science-news/2026-guideline-for-the-early-management-of-patients-with-acute-ischemic-stroke/top-things-to-know","us",1],
+evt:["Pilgram-Pastor S. и соавт. Осложнения тромбэктомии. J NeuroIntervent Surg 2021 (Швейцария, обзор)","https://pmc.ncbi.nlm.nih.gov/articles/PMC8458081","eu",1],
+chs:["Синдром гиперперфузии после КЭА и КАС (обзор)","https://pmc.ncbi.nlm.nih.gov/articles/PMC5012059/","us",1],
+hd:["Гемодинамическая депрессия после КАС: 93 пациента, один центр","https://pmc.ncbi.nlm.nih.gov/articles/PMC8118931","us",1],
+val:["Bansal A. и соавт. Осложнения клапанных вмешательств. EuroIntervention 2024, EIJ-D-24-00066 (обзор)","https://eurointervention.pcronline.com/doi/10.4244/EIJ-D-24-00066","eu",1],
+ash:["ASH 2018: гепарин-индуцированная тромбоцитопения","https://pmc.ncbi.nlm.nih.gov/articles/PMC6258919","us",1],
+asra:["Токсичность местных анестетиков: случай и разбор ASRA 2020","https://pmc.ncbi.nlm.nih.gov/articles/PMC12234403/","us",1],
+skin:["Лучевые поражения кожи: что знать интервенционному радиологу (пороги по NCRP 168)","https://pmc.ncbi.nlm.nih.gov/articles/PMC5489635","us",1],
+air:["Системная воздушная эмболия: тактика (обзор)","https://pmc.ncbi.nlm.nih.gov/articles/PMC5798983","us",1],
+acs25:["ACC/AHA 2025: острые коронарные синдромы, краткая версия","https://www.hendrickhealth.org/documents/content/2025-ACS-Guidelines-at-a-Glance.pdf","us",1],
+esc23:["ESC 2023: острые коронарные синдромы","https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines","eu",0],
+pace:["ESC 2021: кардиостимуляция и ресинхронизация","https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines","eu",0]
+};
+const SEC=[
+["fem","Бедренный доступ"],["rad","Лучевой доступ"],["cor","Коронарные артерии"],["valve","ТИАК"],["neuro","Сонные и мозговые артерии"],["aorta","Аорта и стент-графты"],["per","Артерии ног и таза"],["ven","Вены"],["emb","Эмболизации"],["sys","Системные осложнения"]];
+const SIG=[["hypo","Упало давление"],["leak","Контраст за контуром сосуда"],["slow","Нет или замедлен кровоток"],["st","Боль в груди, подъём ST"],["rhythm","Брадикардия или аритмия"],["neuro","Неврологический дефицит"],["limb","Бледная или холодная конечность"],["swell","Гематома, отёк, напряжение"],["stuck","Инструмент застрял или потерян"],["skin","Сыпь, отёк, бронхоспазм"],["late","Жар или боль после операции"],["lab","Изменились анализы"]];
+// u: 1 минуты, 2 часы, 3 планово. sg: признаки. ru/we: [текст, класс, источник]; "!" перед источником = первоисточник не открыт
+const D=[
+// ---------- БЕДРЕННЫЙ ДОСТУП
+{id:"groin-hematoma",s:"fem",t:"Гематома в паху",u:2,sg:["swell","hypo"],
+see:["Припухлость и боль в месте пункции","Снижение гемоглобина","Нет пульсации и шума, иначе думать о ложной аневризме"],
+now:["Ручная компрессия над местом прокола артерии: оно выше и медиальнее кожного прокола","АД, ЧСС, пульс на стопе, отметить границы маркером","Гемоглобин, группа крови; решить вопрос об антикоагулянте"],
+next:["УЗИ: исключить ложную аневризму и АВ-фистулу","Гипотония без роста гематомы: искать забрюшинное кровотечение","Напряжённая кожа, нейропатия, продолжающийся рост: хирургическая ревизия"],
+no:["Не накладывать повязку вместо ручной компрессии при активном кровотечении"],
+ru:[["Пункция артерии под УЗ-контролем: меньше попыток, проколов вены и кровотечений","УУР C, УДД 5","ali"],["При ОКС предпочтителен лучевой доступ, если он освоен в учреждении","ЕОК I A (УУР A, УДД 1)","stemi"],["Чрескожный доступ при ЭВПА под контролем визуализации","ESVS/ЕОК IIa (УУР A, УДД 1)","aba"]],
+we:[["УЗ-контроль при чрескожном бедренном доступе для ЭВПА брюшной аорты","ESVS I A","esvsa"],["УЗ-контроль пункции ОБА при TEVAR","ESVS I","esvst"],["При ОКС лучевой доступ предпочтительнее бедренного","рекомендуется","acs25"]]},
+{id:"retroperitoneal",s:"fem",t:"Забрюшинная гематома",u:1,sg:["hypo","swell"],
+see:["Гипотония и тахикардия без видимой гематомы","Боль в спине, боку, внизу живота","Чаще при пункции выше паховой связки и проколе задней стенки"],
+now:["Инфузия, кровь, вазопрессор как мост","Остановить антикоагулянт, протамин после извлечения коронарных инструментов","Стабилен: КТ с контрастом. Нестабилен: сразу ангиография с другого доступа, КТ не ждать"],
+next:["Баллонная тампонада с контралатерального или лучевого доступа","Стент-графт в наружную подвздошную или эмболизация ветви (нижняя надчревная, огибающая)","Неудача или сдавление: хирургия"],
+no:["Не ставить стент-графт в зону ОБА без крайней необходимости: перекрывается глубокая бедренная артерия","Не отвозить нестабильного пациента на КТ"],
+ru:[],we:[["Протамин: около 1 мг на 80–100 ЕД гепарина, не больше 50 мг","без класса","eij"]]},
+{id:"pseudoaneurysm",s:"fem",t:"Ложная аневризма бедренной артерии",u:2,sg:["swell"],
+see:["Пульсирующее образование, систолический шум","УЗИ: полость с током «инь-ян» и шейка с маятниковым кровотоком","Измерить полость, длину и ширину шейки"],
+now:["Меньше 2 см и стабильна: наблюдение, УЗИ раз в неделю до тромбоза","Больше 2 см, рост или боль: лечить","Пересмотреть антикоагулянты"],
+next:["Инъекция тромбина под УЗИ: успех 93–97 %, осложнения 1,2 %, дистальная эмболия 0,5 %","УЗ-компрессия циклами по 10 мин: успех 63–88 %, в среднем 37 мин","Повторное УЗИ через 24–48 ч"],
+alert:["Хирургия: быстрый рост, инфекция, некроз кожи, сдавление нерва, ишемия"],
+no:["Не вводить тромбин при широкой короткой шейке без баллонной защиты и при сопутствующей АВ-фистуле","Не пунктировать полость у самой шейки"],
+ru:[],we:[["Меньше 2 см: наблюдение. Больше 2 см: активное лечение, тромбин предпочтителен","без класса","psa"],["После ТИАК: меньше 3–3,5 см обычно наблюдают, крупнее 3,5 см или растущую лечат тромбином","без класса","val"]],
+diff:"Порог наблюдения разный: 2 см в обзоре ACC (2019) и 3–3,5 см в обзоре EuroIntervention (2024) для пациентов после ТИАК. На антикоагулянтах спонтанный тромбоз менее вероятен, поэтому практичнее порог 2 см."},
+{id:"av-fistula",s:"fem",t:"Артериовенозная фистула",u:3,sg:["swell"],
+see:["Непрерывный шум и дрожание","УЗИ: сброс в вену, артериализованный венозный кровоток","Причина: прокол ниже бифуркации ОБА"],
+now:["Наблюдение: часть закрывается сама","Оценить признаки сброса: отёк, ишемия, сердечная недостаточность"],
+next:["Сохраняется и значима: стент-графт вне зоны сгибания или хирургия","Контрольное УЗИ"],
+no:["Не вводить тромбин: он уйдёт в вену"],ru:[],we:[]},
+{id:"access-ischemia",s:"fem",t:"Ишемия ноги после пункции",u:1,sg:["limb","slow"],
+see:["Боль, бледность, нет пульса ниже пункции","Причины: диссекция, тромбоз, устройство закрытия, крупный интродьюсер, эмболия"],
+now:["Гепарин, если нет активного кровотечения","УЗИ у постели, затем ангиография с противоположной стороны","Окклюзирующий интродьюсер: удалить или наладить антеградную перфузию"],
+next:["Диссекция: длительная инфляция, при ограничении кровотока стент","Тромб: аспирация","Устройство закрытия в просвете ОБА: чаще открытая ревизия"],
+no:["Не откладывать при нарушении чувствительности или движений: это угроза конечности"],
+ru:[["Контрольная ангиография после открытых и эндоваскулярных вмешательств","УУР C, УДД 4","ali"],["Чрескожная аспирация шприцем 50 мл; нет эффекта за 30–60 мин: механическая тромбэктомия или катетерный тромболизис","УУР C, УДД 4","ali"]],
+we:[["Аспирационная и механическая тромбэктомия при острой ишемии","ESVS IIa C","esvsl"]]},
+{id:"closure-infection",s:"fem",t:"Инфекция места доступа",u:2,sg:["late","swell"],
+see:["Боль, покраснение, отделяемое, лихорадка через дни или недели","Чаще после устройства закрытия или повторной пункции"],
+now:["Посевы крови и раны до антибиотика","Антибиотик с активностью против стафилококка по протоколу","УЗИ или КТ: абсцесс, инфицированная ложная аневризма"],
+next:["Инородный материал или аневризма: хирургическая санация и реконструкция"],
+no:["Не вводить тромбин и не ставить стент-графт в инфицированную аневризму как окончательное лечение"],ru:[],we:[["Инфекция ложной аневризмы: показание к операции","без класса","psa"]]},
+// ---------- ЛУЧЕВОЙ
+{id:"radial-spasm",s:"rad",t:"Спазм лучевой артерии",u:2,sg:["stuck","limb"],
+see:["Боль, катетер «зажат»","Сопротивление при любой манипуляции"],
+now:["Остановиться, седация и обезболивание","Внутриартериально верапамил 2,5–5 мг и (или) нитроглицерин 100–200 мкг","Тепло на предплечье, подождать"],
+next:["Катетер меньшего диаметра, гидрофильный интродьюсер или другой доступ","Катетер не выходит: глубокая седация или наркоз"],
+no:["Не тянуть силой: возможен отрыв (эверсия) артерии","Верапамил не вводить при брадикардии, АВ-блокаде, шоке и низкой ФВ"],
+ru:[],we:[["Верапамил около 5 мг, один или с нитроглицерином, эффективнее других схем","обзор консенсуса","bern"],["Верапамил или дилтиазем 2,5–5 мг с нитроглицерином 100–200 мкг","без класса","bjc"]]},
+{id:"radial-entrap",s:"rad",t:"Перегиб или захват катетера",u:2,sg:["stuck"],
+see:["Кривая давления исчезла, катетер не вращается","На скопии петля или узел"],
+now:["Прекратить вращение, посмотреть скопию предплечья и плеча","Осторожно провести проводник 0,035″ и расправить","Захват спазмом: вазодилататоры, седация"],
+next:["Зафиксировать дистальный конец манжетой и раскрутить в обратную сторону","Длинный интродьюсер поверх катетера или петля с бедренного доступа","Не удалось: наркоз, затем хирургия"],
+no:["Не вытягивать узел через интродьюсер"],ru:[],we:[["Проводник 0,035″, затем манжета, длинный интродьюсер, бедренная петля","без класса","bjc"]]},
+{id:"radial-perf",s:"rad",t:"Перфорация лучевой или плечевой артерии",u:2,sg:["leak","swell"],
+see:["Боль, нарастающая гематома","Экстравазация при съёмке","Проводник ушёл в мелкую ветвь"],
+now:["Сохранить проводник, провести через место перфорации длинный интродьюсер или катетер: он тампонирует её изнутри","Наружная компрессия или манжета","Процедуру обычно можно закончить через этот же доступ"],
+next:["Контрольная съёмка перед удалением интродьюсера","Сохраняется: протамин, баллон до 20 мин, стент-графт, хирургия","Наблюдать за предплечьем: риск компартмент-синдрома"],
+no:["Не удалять проводник до контроля перфорации"],ru:[],we:[["Длинный интродьюсер или гайд; затем протамин, манжета, баллон до 20 мин, стент-графт","без класса","bjc"]]},
+{id:"forearm-hematoma",s:"rad",t:"Гематома предплечья",u:2,sg:["swell"],
+see:["Шкала EASY определяет объём помощи"],
+grade:[["I","≤ 5 см, у места пункции","Анальгезия, поправить браслет, лёд"],["II","≤ 10 см","То же и дополнительная компрессия"],["III","> 10 см, ниже локтя","Манжета или эластичный бинт, контроль кисти"],["IV","выше локтя","То же, поиск перфорации, решить вопрос об антикоагулянте"],["V","угроза ишемии кисти","Сосудистый хирург: компартмент-синдром"]],
+now:["Определить класс и отметить границы","Манжета короткими циклами с контролем сатурации на пальце","Приподнять руку"],
+next:["Осмотр каждые 15–30 мин до стабилизации, затем через 24 ч","Боль при пассивном разгибании пальцев, онемение, напряжение: хирург сразу"],
+no:["Не ждать исчезновения пульса: при компартмент-синдроме он долго сохраняется"],
+ru:[["Верхняя конечность: фасциотомия при ишемии более 6 ч с отёком, болью и давлением в футляре выше 30 мм рт. ст.","в тексте «УУР 4, УДД C», буквы переставлены","ali"]],
+we:[["Классификация EASY I–V; при сомнении измерить внутрифутлярное давление","без класса","bjc"],["Компартмент-синдром: экстренная консультация сосудистого хирурга и фасциотомия","без класса","usc"]]},
+{id:"rao",s:"rad",t:"Окклюзия лучевой артерии",u:3,sg:["limb"],
+see:["Нет пульса; обратный тест Барбо: кривая не восстанавливается (тип D)","УЗИ: нет кровотока","Часто бессимптомна: проверять всем до выписки"],
+now:["Компрессия локтевой артерии на той же руке 1 ч","Симптомов ишемии кисти нет: амбулаторно"],
+next:["НМГ на 1–4 недели при ранней окклюзии и низком риске кровотечения","Реканализация при ишемии кисти или если артерия нужна снова"],
+no:["Не передавливать артерию полностью: кровоток во время гемостаза должен сохраняться"],prev:["Гепарин ≥ 75 ЕД/кг и при диагностической процедуре","«Проходимый» гемостаз, компрессия ≤ 120 мин","Наименьший диаметр интродьюсера"],
+ru:[],we:[["Гепарин ≥ 75 ЕД/кг или НМГ 0,5 мг/кг при любом лучевом доступе","консенсус","bern"],["Проходимый гемостаз ≤ 120 мин; компрессия локтевой артерии снижает окклюзию с 4,3 до 1,0 % (PROPHET II)","консенсус","bern"],["Лечение ранней окклюзии: НМГ 1–4 недели или временная компрессия локтевой артерии","консенсус","bern"]]},
+{id:"radial-psa",s:"rad",t:"Ложная аневризма или АВ-фистула руки",u:3,sg:["swell"],
+see:["Пульсирующее образование или шум на запястье","Подтвердить УЗИ"],
+now:["Аневризма: пневматическая компрессия 3–4 ч, затем эластичная повязка на 24 ч","Фистула: наблюдение, часть закрывается"],
+next:["Аневризма сохраняется: тромбин под УЗИ","Больше 3 см, боль, неудача компрессии: хирургия","Фистула с обкрадыванием или венозным застоем: хирургия"],no:[],
+ru:[["Компрессия в первые 3 дня с УЗ-контролем, при неудаче ушивание или перевязка","клинический случай","rad25"]],we:[["Компрессия 3–4 ч, затем тромбин; операция при размере более 3 см","без класса","usc"]]},
+// ---------- КОРОНАРНЫЕ
+{id:"cor-dissection",s:"cor",t:"Диссекция коронарной артерии",u:1,sg:["slow","st","leak"],
+see:["Линия просветления или контраст за контуром, задержка контраста","Типы NHLBI A–F"],
+grade:[["A","просветление, контраст не задерживается","Обычно наблюдение"],["B","два просвета, задержки нет","Обычно наблюдение, если TIMI 3"],["C","контраст снаружи просвета","Стент"],["D","спиральная","Стент"],["E","новый дефект наполнения","Стент, исключить тромб"],["F","нет кровотока","Стент немедленно"]],
+now:["Удержать проводник в истинном просвете","Не вводить контраст под давлением","Положение неясно: ВСУЗИ, а не слепое раздувание"],
+next:["Закрыть место входа стентом, затем продвигаться по ситуации","TIMI < 3 после стента: искать внутристеночную гематому на ВСУЗИ","Потеря просвета: параллельный проводник, при неудаче хирургия"],
+no:["Не удалять проводник","Не делать ОКТ при активной диссекции: введение контраста её расширяет"],
+ru:[["ВСУЗИ или ОКТ как вспомогательный метод во время ЧКВ","ЕОК IIa A (УУР A, УДД 2)","stemi"]],
+we:[["Стент на место входа, лучше под ВСУЗИ; отношение баллон/артерия > 1,2 повышает риск","без класса","pci"],["Внутрисосудистая визуализация при ЧКВ сложных поражений при ОКС","рекомендуется","acs25"]]},
+{id:"dunning",s:"cor",t:"Аортокоронарная диссекция",u:1,sg:["leak","st","hypo"],
+see:["Контраст задерживается в синусе или поднимается по аорте","Классификация Dunning"],
+grade:[["1","только коронарный синус","Стент на устье; хирургия 0 %"],["2","по аорте < 4 см","Стент на устье, КТ; хирургия около 17 %"],["3","по аорте ≥ 4 см","Стент на устье и кардиохирург; хирургия около 40 %"]],
+now:["Прекратить инъекции в устье, отвести катетер","Стент на устье: закрыть вход, лучше под ВСУЗИ","ЭхоКГ: тампонада, аортальная регургитация"],
+next:["КТ-аортография для контроля протяжённости","АД и ЧСС под контролем","Класс 3, регургитация, тампонада, нарастание: операция"],
+no:["Не продолжать съёмку автоматическим инжектором"],ru:[],
+we:[["Стентирование устья; доля операций 0, 17,4 и 40,3 % для классов 1–3","без класса","pci"],["В серии ЧКВ при ХОКА (27 случаев) 70 % стентированы, экстренных операций не было","регистр","jic"]]},
+{id:"cor-perforation",s:"cor",t:"Перфорация коронарной артерии",u:1,sg:["leak","hypo","st"],
+see:["Экстравазация, боль, гипотония","Дистальная перфорация проводником может проявиться через часы"],
+grade:[["I","кратер без экстравазации","Наблюдение, ЭхоКГ, иногда баллон"],["II","пропитывание без струи","Баллон, ЭхоКГ"],["III","струя через отверстие ≥ 1 мм","Баллон немедленно, стент-графт"],["III CS","сброс в камеру сердца","По гемодинамике"]],
+now:["Баллон 1:1 на место или чуть проксимальнее, низкое давление, 5–10 мин","ЭхоКГ сразу, набор для перикардиоцентеза открыть","Остановить ингибитор IIb/IIIa, позвать хирурга и анестезиолога"],
+next:["Крупный сосуд: стент-графт (второй гайд или «пинг-понг», чтобы не снимать тампонаду)","Дистальная: спираль, жир, аутосгусток через микрокатетер","Кровотечение продолжается: хирургия","ЭхоКГ через 1–2 ч и на следующее утро"],
+no:["Не удалять проводник","Не вводить протамин, пока инструменты в коронарной артерии: риск тромбоза"],
+ru:[],we:[["Протамин 1 мг на 100 ЕД гепарина (обычно 25–50 мг) после удаления всех устройств","без класса","pci"],["Дистальная перфорация: длительная инфляция низким давлением 1:1, затем эмболизация","без класса","scai"],["Протамин не больше 50 мг, прекратить ингибитор IIb/IIIa","без класса","eij"]]},
+{id:"tamponade",s:"cor",t:"Тампонада сердца",u:1,sg:["hypo","rhythm"],
+see:["Гипотония, тахикардия, набухшие вены","Неподвижный контур сердца на скопии","ЭхоКГ: выпот, коллапс правых камер","После АКШ выпот может быть локальным"],
+now:["Перикардиоцентез под ЭхоКГ или скопией, оставить дренаж","Инфузия и вазопрессор как мост","Одновременно баллон в место перфорации"],
+next:["Закрыть источник","Аутотрансфузия аспирированной крови по протоколу","Продолжается кровотечение или выпот в сгустках: хирургия"],
+no:["Не ждать классической триады Бека: при быстром накоплении она неполная","Избегать высокого ПДКВ и индукции наркоза до дренирования"],
+ru:[],we:[["Перикардиоцентез; срочная операция при продолжающейся экстравазации, особенно после АКШ","без класса","pci"],["Готовить дренирование при любом подозрении, звать ЭхоКГ, хирурга, анестезиолога","без класса","scai"]]},
+{id:"no-reflow",s:"cor",t:"No-reflow",u:1,sg:["slow","st","hypo"],
+see:["TIMI ≤ 2 без механической причины","Чаще при ОКС, вмешательстве на шунте, ротационной атерэктомии"],
+now:["Исключить диссекцию, тромб, спазм, воздух, недораскрытие стента","Поднять АД, проверить ACT","Препарат дистально через микрокатетер, а не в гайд"],
+next:["Повторять и чередовать препараты","Крупный тромб: аспирация, ингибитор IIb/IIIa","Шок: механическая поддержка"],
+dose:[["Эпинефрин","50–200 мкг и/к","выбор при гипотонии"],["Аденозин","50–200 мкг и/к","осторожно: бронхоспазм, АВ-блокада"],["Верапамил","100–250 мкг и/к","не при гипотонии и брадикардии"],["Нитропруссид","50–200 мкг и/к","не при гипотонии"],["Никардипин","50–200 мкг и/к","не при гипотонии"]],
+no:["Нитроглицерин не лечит no-reflow: он расширяет крупные артерии, а не артериолы","Не ставить новые стенты «на замедление»"],
+ru:[["Рутинная тромбаспирация не рекомендуется; решение индивидуально по ангиограмме","ЕОК III A (УУР A, УДД 1)","stemi"],["Эпинефрин 100 мкг и/к при рефрактерном no-reflow: TIMI 3 у 55,6 % против 0 % (n = 40, не рандомизировано)","исследование","vysh"]],
+we:[["Дозы препаратов в таблице выше; ингибитор IIb/IIIa при большом тромбе или no-reflow","без класса","pci"],["Ингибитор IIb/IIIa как спасение при no-reflow или тромбозе","ESC IIa C","!esc23"],["Рутинная тромбаспирация не рекомендуется","ESC III A","!esc23"]]},
+{id:"stent-thrombosis",s:"cor",t:"Острая окклюзия, тромбоз стента",u:1,sg:["st","slow","rhythm"],
+see:["Обрыв контраста, боль, подъём ST","Острый 0–24 ч, подострый до 30 суток, поздний до 1 года, очень поздний позже"],
+now:["Удержать проводник, проверить ACT, добавить гепарин","Восстановить кровоток: баллон, аспирация по ситуации","Уточнить, принят ли ингибитор P2Y12"],
+next:["ВСУЗИ или ОКТ после восстановления кровотока: недораскрытие, мальаппозиция, краевая диссекция","Устранить причину: некомплаентный баллон или стент на диссекцию","Ингибитор IIb/IIIa при массивном тромбе; более сильный P2Y12, если нет противопоказаний"],
+no:["Не ставить стент в стент без визуализации причины"],
+ru:[["Определение и сроки тромбоза стента (ИМ типа 4b)","классификация","nste"],["ВСУЗИ и ОКТ снижают риск тромбоза и рестеноза стента","ЕОК IIa A (УУР A, УДД 2)","stemi"]],
+we:[["Сохранить доступ проводником, найти механизм, лечить причину","без класса","pci"],["Ингибитор IIb/IIIa при тромботическом осложнении","ESC IIa C","!esc23"]]},
+{id:"side-branch",s:"cor",t:"Окклюзия боковой ветви",u:2,sg:["slow","st"],
+see:["Ветвь исчезла после стента в главной","Боль, изменения ST в её бассейне"],
+now:["Оставить «зажатый» проводник как ориентир","Рекросс вторым проводником через дистальную ячейку","Баллон малого диаметра, затем kissing"],
+next:["Значимая ветвь не открывается: T или TAP","Контрольная проксимальная оптимизация (POT)"],
+no:["Не раздувать баллоны высокого давления при зажатом проводнике","Не гнаться за мелкой ветвью без ишемии"],ru:[],we:[["Проводники в обе ветви до стентирования","без класса","jic"]]},
+{id:"stent-loss",s:"cor",t:"Потеря стента",u:2,sg:["stuck"],
+see:["Стент соскочил с баллона","Виден на скопии отдельно от системы"],
+now:["Не терять проводник внутри стента","Маленький баллон провести дистальнее стента, раздуть и тянуть вместе","Проверить ACT"],
+next:["Петля-ловушка или скрученные проводники","Не удалось: раскрыть на месте или прижать другим стентом","На периферии: петля"],
+no:["Не прижимать стент в стволе ЛКА"],ru:[],we:[["Малый баллон, петля, скрученные проводники; «раздавливание» как запасной вариант, кроме ствола","без класса","pci"]]},
+{id:"burr",s:"cor",t:"Застрявший бур ротаблатора (кокеши)",u:1,sg:["stuck","slow","st"],
+see:["Бур прошёл за кальцинированный стеноз и не возвращается","Скорость упала, катетер не двигается, ишемия"],
+now:["Отпустить педаль: вращение не освобождает","Вазодилататор и/к, гепарин по ACT","Аккуратные движения вперёд-назад приводом с фиксацией гайда"],
+next:["Второй проводник рядом с буром и баллон проксимальнее","Глубокая интубация гайда или удлинитель: отрезать привод и надвинуть удлинитель на бур","Вытянуть бур, проводник и гайд единым блоком","Не вышло: хирургия"],
+prev:["Отношение бур/артерия 0,4–0,6, «клюющие» короткие проходы","Не останавливать бур внутри стеноза"],
+no:["Не нажимать педаль повторно","Не тянуть рывком: перфорация и диссекция ствола"],
+ru:[],we:[["Продолжать вращение бесполезно или вредно; тракция, второй проводник с баллоном, глубокая интубация","консенсус","rota"],["Баллон рядом, тракция единым блоком, петля, затем хирургия","без класса","pci"]]},
+{id:"wire-fracture",s:"cor",t:"Отрыв проводника или баллона",u:2,sg:["stuck"],
+see:["Фрагмент на скопии","Проводник раскрутился или не выходит из-под стента"],
+now:["Определить оба конца фрагмента, проверить ACT","Микрокатетер или малый баллон по проводнику до места захвата","Петля, скрученные проводники"],
+next:["Короткий дистальный фрагмент: можно оставить под стентом и усилить антитромботическую терапию","Нити в стволе или аорте: удалять, при неудаче хирургия"],
+no:["Не тянуть рывком: разматывается оплётка, деформируется стент"],ru:[],we:[["Стентирование поверх фрагмента, если извлечь не удалось","без класса","jic"]]},
+{id:"stent-deform",s:"cor",t:"Продольная деформация стента",u:2,sg:["stuck","slow"],
+see:["Участок уплотнения или разрыва на стенте","Следующий инструмент не проходит","Чаще устьевые поражения"],
+now:["Удержать проводник в просвете","Проверить ход проводника на ВСУЗИ"],
+next:["Дилатация баллонами с нарастанием диаметра","Дефект покрытия: дополнительный стент"],
+no:["Не толкать инструмент силой","Не менять проводник без визуализации"],ru:[],we:[]},
+{id:"coronary-air",s:"cor",t:"Воздух в коронарной артерии",u:1,sg:["st","slow","hypo","rhythm"],
+see:["Пузырьки на скопии","Внезапная боль, гипотония, подъём ST, чаще в бассейне ПКА"],
+now:["Кислород 100 %","Аспирация через гайд или аспирационный катетер","Энергичное введение физраствора или крови, разрушение пузырей проводником"],
+next:["Атропин, вазопрессоры","Аденозин и/к при сохраняющемся замедлении","СЛР или механическая поддержка"],
+no:["Не вводить ничего, пока не проверена система на воздух"],
+prev:["Обратный ток крови из гайда после каждого инструмента, медленное извлечение баллонов"],
+ru:[],we:[["Кислород, инотропы, форсированное введение физраствора или крови, аспирация","без класса","pci"]]},
+{id:"cor-shock",s:"cor",t:"Кардиогенный шок во время ЧКВ",u:1,sg:["hypo","st","rhythm"],
+see:["САД < 90 мм рт. ст. с признаками гипоперфузии","Причины: ишемия, тампонада, разрыв, кровотечение, правый желудочек, аритмия"],
+now:["ЭхоКГ, контроль доступа, ангиография обеих артерий","Норадреналин, при низком выбросе добавить инотроп","Открыть виновную артерию"],
+next:["Ранний звонок команде шока","Механическая поддержка у отобранных пациентов","Контроль конечности и кровотечения на устройстве"],
+no:["Не начинать поддержку, не исключив тампонаду и кровотечение"],ru:[],
+we:[["Микроаксиальный насос разумен у отобранных пациентов с шоком при ИМ; выше риск кровотечения, ишемии конечности и диализа","ACC/AHA, «разумно»","acs25"],["Рутинная ВАБК при шоке без механических осложнений не рекомендуется","ESC III B","!esc23"]]},
+{id:"pci-stroke",s:"cor",t:"Инсульт во время коронарной процедуры",u:1,sg:["neuro"],
+see:["Новый дефицит, афазия, нарушение взора, возбуждение","Отличать от контрастной энцефалопатии и гипогликемии"],
+now:["Зафиксировать время начала, глюкоза, NIHSS","Инсультная команда, КТ и КТ-ангиография","Не снимать артериальный доступ"],
+next:["Окклюзия крупной артерии: тромбэктомия","Кровоизлияние: отменить гепарин, протамин"],
+no:["Не вводить тромболитик на фоне гепарина без проверки свёртывания"],
+ru:[["КТ или МРТ при ухудшении NIHSS на 4 балла и более, на 2 в одной категории или при новых симптомах","УУР C, УДД 5","ins"]],we:[]},
+// ---------- ТИАК
+{id:"annulus-rupture",s:"valve",t:"Разрыв фиброзного кольца",u:1,sg:["hypo","leak"],
+see:["Обвал давления сразу после раскрытия клапана","Экстравазация у корня, гемоперикард","Частота < 1 %"],
+now:["ЭхоКГ, перикардиоцентез","Протамин","Кровь, вазопрессоры, кардиохирург в операционную"],
+next:["Отграниченный: консервативно, КТ-контроль","Неотграниченный: операция; летальность выше 75 %"],
+prev:["Размер по МСКТ, без превышения более 20 %","Кальций в ВОЛЖ: самораскрывающийся клапан"],
+no:["Не делать постдилатацию при подозрении на разрыв"],ru:[],
+we:[["Отграниченный: нейтрализация антикоагулянта и наблюдение. Неотграниченный: дренаж, нейтрализация, возможно операция","без класса","val"]]},
+{id:"tavi-coronary",s:"valve",t:"Обструкция коронарной артерии",u:1,sg:["hypo","st","slow"],
+see:["Гипотония, изменения ST после имплантации","Нарушение кинетики на ЭхоКГ","Чаще слева и при «клапан в клапан» (около 2,5 %)"],
+now:["Немедленная катетеризация устья","Баллон, стент по технике «дымохода»","Поддержка кровообращения, при необходимости ЭКМО"],
+next:["Не удалось: экстренное АКШ"],
+prev:["Расстояние от виртуального клапана до устья ≤ 4 мм: высокий риск","Защита проводником или стентом, рассечение створки (BASILICA)"],no:[],
+ru:[["ТИАК не рекомендуется при высоком риске обструкции (малое расстояние до устьев)","ЕОК/РКО III C (УУР C, УДД 5)","asru"]],
+we:[["30-дневная летальность близка к 50 %; катетеризация, стент-«дымоход», ЭКМО, АКШ","без класса","val"]]},
+{id:"tavi-embol",s:"valve",t:"Смещение или эмболизация клапана",u:1,sg:["stuck","hypo"],
+see:["Клапан сместился в аорту или желудочек","Тяжёлая регургитация"],
+now:["Сохранить проводник через клапан: он не даст клапану перевернуться","Самораскрывающийся: петля и репозиция","Баллонорасширяемый: стабилизировать в аорте"],
+next:["Второй клапан в правильную позицию","Смещение в желудочек: операция"],
+no:["Не удалять проводник"],ru:[],we:[["Петля, второй клапан, операция при желудочковом положении","без класса","val"]]},
+{id:"tavi-block",s:"valve",t:"АВ-блокада после ТИАК",u:1,sg:["rhythm","hypo"],
+see:["Полная АВ-блокада, новая БЛНПГ, удлинение PR","Высокий риск: исходная БПНПГ, глубокая имплантация"],
+now:["Временная стимуляция; надёжный электрод, если блокада сохраняется","Отменить препараты, замедляющие проведение"],
+next:["Полная блокада сохраняется 24–48 ч: постоянный ЭКС","Новая БЛНПГ: мониторирование или ЭФИ"],
+no:["Не удалять электрод сразу у пациента с исходной БПНПГ"],ru:[],
+we:[["Постоянный ЭКС, если полная или высокая АВ-блокада держится 24–48 ч","ESC I B","!pace"],["Предсердная стимуляция 70–120 в мин в конце: нет Венкебаха, значит, ЭКС понадобится лишь 1,3 %","одна серия","val"]]},
+{id:"tavi-lv",s:"valve",t:"Перфорация желудочка проводником",u:1,sg:["hypo"],
+see:["Тампонада во время или вскоре после ТИАК","Источник: жёсткий проводник в ЛЖ или электрод в ПЖ"],
+now:["ЭхоКГ, перикардиоцентез","Протамин после завершения критического этапа"],
+next:["Правый желудочек часто закрывается сам на дренаже","Левый желудочек: чаще операция"],
+prev:["Преформированный проводник, контроль петли в ЛЖ"],no:[],ru:[],we:[]},
+{id:"tavi-pvl",s:"valve",t:"Парапротезная регургитация",u:2,sg:["hypo"],
+see:["Низкое диастолическое давление, регургитация на ЭхоКГ и аортографии"],
+now:["Определить причину: недораскрытие, положение, недостаточный размер"],
+next:["Недораскрытие: постдилатация","Неверная глубина: второй клапан или петля","Позже: окклюдер"],
+no:["Не раздувать избыточно при кальцинозе ВОЛЖ"],ru:[],we:[]},
+{id:"tavi-access",s:"valve",t:"Сосудистые осложнения крупного доступа",u:1,sg:["hypo","leak","limb"],
+see:["Кровотечение, диссекция или окклюзия подвздошно-бедренного сегмента","Крупные осложнения 6–8 % в современных сериях"],
+now:["Баллон через контралатеральный или лучевой доступ","Стент-графт при разрыве, протамин"],
+next:["Диссекция ограничивает кровоток: длительная инфляция, затем стент","Небольшая бессимптомная: наблюдение"],
+prev:["МСКТ доступа, пункция под УЗИ"],no:["Не удалять интродьюсер без проводника"],
+ru:[["Тяжёлый стеноз бедренных, подвздошных артерий или брюшной аорты: противопоказание к трансфеморальному доступу","ЕОК/РКО III C (УУР C, УДД 5)","asru"]],
+we:[["Длительная баллонная инфляция, при распространённой диссекции стент","без класса","val"]]},
+{id:"tavi-stroke",s:"valve",t:"Инсульт при ТИАК",u:1,sg:["neuro"],
+see:["Новый дефицит при пробуждении или в первые сутки"],
+now:["NIHSS, КТ и КТ-ангиография","Окклюзия крупной артерии: тромбэктомия"],next:["Поиск фибрилляции предсердий, антитромботическая терапия после исключения кровоизлияния"],no:[],
+ru:[["Рассмотреть церебральную защиту при высоком риске эмболии","ЕОК/РКО IIb C (УУР C, УДД 5)","asru"]],we:[]},
+// ---------- НЕЙРО
+{id:"cas-brady",s:"neuro",t:"Брадикардия и гипотония при КАС",u:1,sg:["rhythm","hypo"],
+see:["ЧСС падает при раздувании в бифуркации, вплоть до асистолии","Встречается примерно у половины пациентов"],
+now:["Сдуть баллон, попросить покашлять","Атропин 0,5–1 мг, лучше до постдилатации","Инфузия"],
+next:["САД < 90 мм рт. ст. несмотря на инфузию: вазопрессор","Мониторинг не менее 12 ч, пересмотр гипотензивных","Стойкая асистолия: временная стимуляция"],
+prev:["Не делать постдилатацию при остаточном стенозе < 30 %"],
+no:["Не считать гипотонию рефлекторной, пока не проверены доступ и забрюшинное пространство"],
+ru:[],we:[["Постдилатация не рекомендуется при остаточном стенозе < 30 %","ESVS III","esvsc"],["Гипотония или брадикардия у 51 %; препараты потребовались 48 %","один центр, n = 93","hd"]]},
+{id:"cas-stroke",s:"neuro",t:"Инсульт во время или после КАС",u:1,sg:["neuro","slow"],
+see:["Новый дефицит","Обрыв ветви на ангиограмме мозга"],
+now:["Ангиография ипсилатерального бассейна сразу, доступ не снимать","Проверить стент: тромбоз, протрузия бляшки","АД, глюкоза, ACT"],
+next:["Окклюзия крупной ветви: тромбэктомия","Ангиограмма чистая: КТ, исключить кровоизлияние и гиперперфузию"],
+no:["Не вводить ингибитор IIb/IIIa до исключения кровоизлияния"],
+ru:[["Независимая неврологическая оценка до и после вмешательства","УУР C, УДД 2","cas24"],["Устройства защиты мозга во время КАС; проксимальная защита при стенозе > 90 % и нестабильной бляшке","УУР C, УДД 4 (2016)","car"]],
+we:[["Выбор защиты (фильтр, проксимальная) на усмотрение оператора","ESVS IIa","esvsc"],["Предилатация баллоном < 5 мм для снижения риска инсульта","ESVS IIa","esvsc"]]},
+{id:"cas-thrombosis",s:"neuro",t:"Тромбоз стента или протрузия бляшки",u:1,sg:["neuro","slow"],
+see:["Дефект наполнения в стенте, замедление","Недостаточная антиагрегация, протамин, недораскрытие"],
+now:["Не удалять защиту","ACT, гепарин, аспирация","Протрузия: длительная инфляция или второй стент с мелкой ячейкой"],
+next:["Ингибитор IIb/IIIa после исключения кровоизлияния","Неудача: экстренная эндартерэктомия с удалением стента"],
+no:["Не проводить фильтр через тромб без аспирации"],ru:[],we:[["Двухслойные стенты с сеткой можно рассмотреть при плановом КАС","ESVS IIb","esvsc"]]},
+{id:"filter-full",s:"neuro",t:"Заполненный фильтр",u:2,sg:["slow","neuro"],
+see:["Контраст стоит или идёт медленно перед фильтром","Отличать от спазма ВСА"],
+now:["Аспирировать столб крови перед фильтром до его удаления","Удалить фильтр, полностью не закрывая корзину, если она переполнена"],
+next:["Контрольная ангиография мозга, осмотр"],no:["Не сжимать переполненный фильтр: материал выдавится в мозг"],ru:[],we:[]},
+{id:"filter-stuck",s:"neuro",t:"Фильтр не извлекается",u:2,sg:["stuck"],
+see:["Катетер возврата цепляется за стент"],
+now:["Повернуть голову, попросить глотнуть или вдохнуть","Изогнутый катетер возврата или катетер 4–5 Fr","Сместить гайд"],
+next:["Постдилатация зацепившейся ячейки","Неудача: хирургия"],no:["Не тянуть фильтр через стент силой"],ru:[],we:[]},
+{id:"ica-spasm",s:"neuro",t:"Спазм сонной или мозговой артерии",u:2,sg:["slow"],
+see:["Сужение у кончика фильтра, катетера или стент-ретривера","Исчезает после удаления инструмента, в отличие от диссекции"],
+now:["Подождать, отвести инструмент","Спазм у фильтра: нитроглицерин внутриартериально малыми дозами","При тромбэктомии: нимодипин через промывную линию"],
+next:["Контроль через 5–10 мин","Не проходит: думать о диссекции"],no:["Не вводить вазодилататор при гипотонии"],
+ru:[],we:[["Нимодипин 0,5–1 мг в 500 мл через промывную линию; профилактически не рекомендуется","без класса","evt"]]},
+{id:"neuro-dissection",s:"neuro",t:"Диссекция сонной или позвоночной артерии",u:2,sg:["slow","neuro"],
+see:["Лоскут, сужение «пламенем», двойной просвет","0,6–3,9 % в РКИ тромбэктомии"],
+now:["Сохранить проводник","Небольшая, не ограничивает кровоток: наблюдение"],
+next:["Нарастает стеноз или эмболии: стент","Антитромботическая терапия после КТ"],no:["Не вводить контраст через клиновидно стоящий катетер"],
+ru:[],we:[["Малый лоскут наблюдать; стент при прогрессировании, помня о риске кровоизлияния на антиагрегантах","без класса","evt"]]},
+{id:"hyperperfusion",s:"neuro",t:"Синдром гиперперфузии",u:1,sg:["neuro","late"],
+see:["Головная боль на стороне вмешательства, судороги, очаговые симптомы","Обычно первые дни, возможно до 30 дней","САД > 180 мм рт. ст., рост скорости в СМА в 1,5 раза и более"],
+now:["КТ: исключить кровоизлияние","Снижать АД: лабеталол, клонидин","Судороги: противосудорожные"],
+next:["Интенсивная терапия, транскраниальная допплерография","Кровоизлияние: пересмотреть антиагреганты с нейрохирургом"],
+prev:["Контроль АД до и после, осторожность при критическом стенозе и контралатеральной окклюзии"],
+no:["Избегать вазодилататоров: нитроглицерина, нитропруссида, антагонистов кальция","Не назначать противосудорожные профилактически"],
+ru:[],we:[["Единого целевого АД нет; предпочтительны лабеталол и клонидин, избегать вазодилататоров","обзор","chs"],["Частота после КАС 1,16 %, кровоизлияние 0,74 %","обзор","chs"]]},
+{id:"evt-perf",s:"neuro",t:"Перфорация при тромбэктомии",u:1,sg:["leak","neuro","hypo"],
+see:["Экстравазация, резкий подъём АД, брадикардия","Частота 0,6–4,9 %, летальность выше 50 %"],
+now:["Не отводить сразу инструмент, который перфорировал: он держит отверстие","Снизить АД, нейтрализовать гепарин","Баллон 5–10 мин за попытку"],
+next:["Спираль или клей (NBCA, Onyx) в сегмент, если кровотечение не остановлено","Плоскодетекторная КТ на столе, нейрохирург"],
+no:["Не вводить контраст под давлением"],ru:[],we:[["Последовательность: не отводить устройство, снизить АД, спираль или баллон 5–10 мин, окклюзия сегмента","без класса","evt"]]},
+{id:"evt-newterr",s:"neuro",t:"Эмболия в новый бассейн",u:1,sg:["slow","neuro"],
+see:["Новый обрыв ветви после прохода","4–6 % вместе с дистальной эмболией"],
+now:["Оценить, значима ли зона и доступна ли она","Повторная тромбэктомия: аспирация или малый стент-ретривер"],
+next:["Недоступна: внутриартериальный тромболитик, если нет противопоказаний"],
+prev:["Баллонный гайд, аспирация при тракции"],no:["Не гнаться за мелкой незначимой ветвью"],
+ru:[],we:[["Повторная тромбэктомия при значимой ветви; иначе урокиназа или rt-PA внутриартериально","без класса","evt"]]},
+{id:"evt-bp",s:"neuro",t:"АД после тромбэктомии",u:2,sg:["neuro"],
+see:["Подъём АД после реканализации повышает риск кровоизлияния, резкое снижение ухудшает исход"],
+now:["До и во время: ≤ 180/105 мм рт. ст.","После успешной реканализации: не снижать САД ниже 140"],
+next:["Контрольная КТ или МРТ через 22–36 ч","Ухудшение NIHSS на 4 балла и более: КТ немедленно"],
+no:["Не ставить цель САД < 140 мм рт. ст. в первые 72 ч без отдельного показания"],
+ru:[["При ВСТ и (или) тромбэктомии держать АД ≤ 180/105","без уровня","ins"],["Тромбэктомия без ВСТ: АД < 185/110","УУР B, УДД 2","ins"],["После реканализации: полный регресс симптомов < 140/80; без регресса < 160/90","УУР B, УДД 2 (для первой цели)","ins"],["КТ или МРТ через 22–36 ч","УУР A, УДД 1","ins"]],
+we:[["Интенсивное снижение САД < 140 в первые 72 ч после успешной тромбэктомии вредно","AHA/ASA 3: вред","aha"]],
+diff:"Прямое противоречие. Российская редакция 2022 года допускает АД < 140/80 при полном регрессе симптомов. AHA/ASA 2026 считает интенсивную цель САД < 140 вредной. Перед протоколом сверьте действующую КР 814_1: её текст открыть не удалось."},
+{id:"sich",s:"neuro",t:"Симптомное внутричерепное кровоизлияние",u:1,sg:["neuro","late"],
+see:["Ухудшение NIHSS на 4 балла и более или на 2 в одной категории","Головная боль, рвота, подъём АД"],
+now:["КТ немедленно","Остановить тромболитик, гепарин, антиагреганты","Фибриноген, АЧТВ, тромбоциты, нейрохирург"],
+next:["Гепарин: протамин. После алтеплазы: криопреципитат по фибриногену","Контроль АД, повторная КТ"],
+no:["Не принимать задержку контраста за кровь: помогает двухэнергетическая КТ или контроль через 24 ч"],
+ru:[["Срочная повторная визуализация при ухудшении NIHSS","УУР C, УДД 5","ins"]],we:[["Определение: ухудшение на 4 балла и более; клинически значима в основном гематома PH2","обзор","evt"]]},
+{id:"retriever",s:"neuro",t:"Отрыв стент-ретривера",u:2,sg:["stuck"],
+see:["Устройство отделилось, частота от < 1 до 4 %"],
+now:["Аспирация, микропетля или второй ретривер"],next:["Не удалось: оставить и назначить антиагреганты после КТ"],no:["Не повторять попытки при признаках повреждения стенки"],
+ru:[],we:[["Микропетля, аспирация, второе устройство; иначе оставить на антиагрегантах","без класса","evt"]]},
+{id:"aneurysm-rupture",s:"neuro",t:"Разрыв аневризмы при эмболизации",u:1,sg:["leak","neuro","rhythm"],
+see:["Контраст за куполом, спираль или микрокатетер вне контура","Подъём АД, брадикардия"],
+now:["Не отводить микрокатетер","Раздуть ассистирующий баллон, снизить АД","Протамин"],
+next:["Продолжить быструю укладку спиралей","КТ на столе, наружный дренаж при гидроцефалии"],no:["Не удалять перфорировавшую спираль"],ru:[],we:[]},
+{id:"coil-thrombus",s:"neuro",t:"Тромбоэмболия или смещение спирали",u:1,sg:["slow","neuro","stuck"],
+see:["Дефект наполнения у шейки, обрыв ветви","Петля спирали в несущей артерии"],
+now:["ACT, гепарин","Тромб: ингибитор IIb/IIIa внутриартериально, если аневризма закрыта","Спираль: петля или стент-ретривер"],
+next:["Неизвлекаемая петля: прижать стентом с антиагрегантами"],no:["Не вводить тромболитик при разорвавшейся аневризме"],ru:[],we:[]},
+{id:"contrast-enceph",s:"neuro",t:"Контрастная энцефалопатия",u:2,sg:["neuro"],
+see:["Корковая слепота, спутанность, судороги, парез в первые часы","КТ: усиление или отёк коры, может имитировать САК","Большой объём контраста, ХБП, гипертензия"],
+now:["Исключить окклюзию и кровоизлияние: КТ, КТ-ангиография или МРТ","Контроль АД, противосудорожные при приступах"],
+next:["Обычно регресс за 48–72 ч","Дальше ограничить контраст"],no:["Не ставить диагноз без исключения инсульта"],ru:[],we:[]},
+// ---------- АОРТА
+{id:"iliac-rupture",s:"aorta",t:"Разрыв подвздошной артерии",u:1,sg:["hypo","leak"],
+see:["Гипотония после баллона, проведения или удаления крупного интродьюсера","Кальцинированная, узкая артерия, женский пол"],
+now:["Не удалять проводник и интродьюсер","Баллон на место разрыва или в аорту немедленно, низкое давление","Протамин, кровь"],
+next:["Стент-графт с запасом 1–2 см","Неудача: хирургия"],
+prev:["Оценка доступа до операции, внутрисосудистая литотрипсия или кондуит"],
+no:["Не сдувать баллон, пока стент-графт не готов"],ru:[],
+we:[["Оценка подвздошно-бедренных артерий до TEVAR","ESVS I","esvst"],["Эндоваскулярная или открытая подготовка проблемного доступа","ESVS IIa","esvst"]]},
+{id:"endoleak1",s:"aorta",t:"Эндолик I типа",u:1,sg:["leak","late"],
+see:["Ранний прямой контраст в мешок у проксимальной (IA) или дистальной (IB) зоны","Давление в мешке сохраняется"],
+now:["На столе: повторное моделирование баллоном","Манжета, крупный баллонорасширяемый стент, эндоякоря"],
+next:["IB: удлинить браншу","IA при короткой шейке: фенестрированный или браншированный протез","Не устранён: открытая конверсия"],
+no:["Не завершать операцию с явным эндоликом IA"],
+ru:[["Требует немедленного вмешательства; повторная операция, прежде всего эндоваскулярная","ЕОК/ESVS IIa C (УУР C, УДД 4)","aba"],["Проксимальный: расширить зону фиксации фенестрированными или браншированными изделиями","ЕОК/ESVS IIa C (УУР C, УДД 4)","aba"]],
+we:[["Грудная аорта: повторное вмешательство при эндолике I и III (класс понижен с I)","ESVS IIa","esvst"]]},
+{id:"endoleak2",s:"aorta",t:"Эндолик II типа",u:3,sg:["late"],
+see:["Ретроградный ток из поясничных или нижней брыжеечной артерии","Разрыв реже 1 %"],
+now:["Наблюдение: часто закрывается сам"],
+next:["Рост мешка ≥ 1 см: эмболизация","Перед этим исключить I и III тип","Рост продолжается: открытая операция"],no:["Не эмболизировать стабильный мешок"],
+ru:[["Вмешательство при значимом росте мешка (≥ 1 см)","ЕОК/ESVS I B (УУР B, УДД 1)","aba"],["Рост после неудачных эндоваскулярных попыток: плановая открытая операция","ЕОК/ESVS IIa C (УУР C, УДД 4)","aba"]],
+we:[["Брюшная аорта: плановая конверсия при росте после неудачного лечения","ESVS IIa","esvsa"],["Грудная аорта: вмешательство при росте ≥ 1 см после исключения I и III типов","ESVS IIb","esvst"]]},
+{id:"endoleak3",s:"aorta",t:"Эндолик III типа",u:1,sg:["leak","late"],
+see:["Разъединение модулей или дефект ткани","Системное давление в мешке"],
+now:["Дополнительный модуль внутрь протеза (relining)","Моделирование баллоном в зоне перекрытия"],next:["Неудача: конверсия"],no:["Не оставлять под наблюдением"],
+ru:[["Повторное вмешательство, главным образом эндоваскулярное","ЕОК/ESVS I C (УУР C, УДД 4)","aba"]],we:[["Грудная аорта: повторное вмешательство","ESVS IIa","esvst"]],
+diff:"Российские эксперты (2024) дают для III типа класс I. ESVS 2026 для грудной аорты понизил класс вмешательства при эндоликах I и III с I до IIa."},
+{id:"limb-occlusion",s:"aorta",t:"Окклюзия бранши стент-графта",u:1,sg:["limb","slow"],
+see:["Новая перемежающаяся хромота или острая ишемия после ЭВПА","Перегиб, узкая бифуркация, выход в наружную подвздошную"],
+now:["КТ-ангиография, гепарин","Определить стадию ишемии по Резерфорду"],
+next:["Тромбэктомия или тромболизис, затем стент на перегиб","Неудача: перекрёстное бедренно-бедренное шунтирование"],
+prev:["Ангиография без жёсткого проводника в конце операции"],no:["Не раздувать баллон вне протеза в тромбе"],
+ru:[["ЭВПА повысила риск тромбоза стент-графта; новые системы устойчивее к перегибам","комментарий","ali"]],
+we:[["Новая или нарастающая ишемия ноги после операции на аорте: немедленно исключить перегиб или окклюзию протеза","ESVS I B","esvsa"]]},
+{id:"sci",s:"aorta",t:"Ишемия спинного мозга",u:1,sg:["neuro","limb"],
+see:["Слабость или онемение ног сразу или через дни","Риск: протяжённое покрытие, перекрыты подключичная или внутренние подвздошные"],
+now:["Поднять среднее АД (обычно до 90–100 мм рт. ст.)","Кислород, гемоглобин","Дренаж ликвора"],
+next:["МРТ, интенсивная терапия","Восстановить кровоток по подключичной или внутренней подвздошной"],
+prev:["Этапное лечение, сохранение внутренней подвздошной"],
+no:["Не снижать АД «по протоколу аневризмы» при появлении слабости"],ru:[],
+we:[["Протокол профилактики, раннего выявления и лечения","ESVS I","esvst"],["Спасительный дренаж ликвора может быть предпочтительнее рутинного при протяжённом TEVAR","ESVS IIb","esvst"],["Сохранять кровоток по внутренней подвздошной; этапное лечение","ESVS IIa","esvst"]]},
+{id:"retro-a",s:"aorta",t:"Ретроградная диссекция типа A",u:1,sg:["hypo","neuro","st"],
+see:["Боль, гипотония, инсульт, тампонада во время или после TEVAR"],
+now:["ЭхоКГ, КТ-аортография","Контроль АД и ЧСС"],next:["Экстренная кардиохирургия"],
+prev:["Без избыточного размера и баллона при диссекции, зона посадки в здоровой аорте"],no:["Не лечить тампонаду массивным дренированием без хирурга в операционной"],ru:[],we:[]},
+{id:"renal-cover",s:"aorta",t:"Перекрытие почечной артерии",u:1,sg:["slow","lab"],
+see:["Почка не контрастируется, анурия, боль в боку"],
+now:["Осторожно сместить протез вниз баллоном, если это возможно","Катетеризация устья, стент («дымоход»)"],next:["Неудача: ретроградный или хирургический доступ, контроль функции почек"],no:["Не тратить часы: тёплая ишемия почки"],ru:[],we:[]},
+{id:"colon-ischemia",s:"aorta",t:"Ишемия толстой кишки",u:1,sg:["late","lab"],
+see:["Боль в животе, диарея с кровью, лактат, лейкоцитоз в первые дни","Чаще после разрыва аневризмы"],
+now:["Сигмоидоскопия, КТ","Инфузия, антибиотики"],next:["Трансмуральный некроз: резекция"],no:["Не ждать перитонита"],
+ru:[],we:[["Гибкая сигмоидоскопия для подтверждения после разрыва аневризмы","ESVS IIa","esvsa"]]},
+{id:"abd-acs",s:"aorta",t:"Абдоминальный компартмент-синдром",u:1,sg:["hypo","swell","lab"],
+see:["Напряжённый живот, олигурия, рост давления вдоха после ЭВПА при разрыве","Внутрибрюшное давление > 20 мм рт. ст. и новая органная дисфункция"],
+now:["Измерять давление в мочевом пузыре","Седация, релаксация, ограничить инфузию"],next:["Декомпрессивная лапаротомия","Вакуумная повязка с сетчатой тракцией, раннее закрытие"],no:["Не объяснять анурию только контрастом"],
+ru:[],we:[["Вакуумная система с тракцией сеткой и раннее закрытие живота","ESVS IIa","esvsa"]]},
+{id:"postimplant",s:"aorta",t:"Постимплантационный синдром",u:3,sg:["late","lab"],
+see:["Лихорадка, лейкоцитоз, рост СРБ в первые дни без очага"],
+now:["Осмотр доступа, посевы при температуре > 38 °C","НПВП, если позволяет функция почек"],next:["Держится больше недели или посев положителен: исключить инфекцию протеза"],no:["Не назначать длительный антибиотик без очага"],ru:[],we:[]},
+{id:"graft-infection",s:"aorta",t:"Инфекция стент-графта",u:2,sg:["late","lab"],
+see:["Лихорадка, боль, потеря веса через месяцы и годы","Газ или жидкость у протеза на КТ","Кровотечение из ЖКТ: аортокишечная фистула"],
+now:["Посевы, КТ-ангиография, ПЭТ-КТ","Антибиотик после посевов"],next:["Удаление протеза у пригодных для операции","Кровотечение: стент-графт как мост"],no:["Не откладывать КТ при «сторожевом» кровотечении"],
+ru:[["ПЭТ-КТ с ФДГ при подозрении на инфекцию протеза","ЕОК/ESVS IIb C (УУР C, УДД 4)","aba"],["Антибиотикопрофилактика при вмешательстве","ЕОК/ESVS I A (УУР A, УДД 1)","aba"]],we:[]},
+// ---------- ПЕРИФЕРИЯ
+{id:"per-perf",s:"per",t:"Перфорация бедренной или берцовой артерии",u:2,sg:["leak","swell"],
+see:["Небольшая экстравазация после проводника или баллона","Риск невелик, опасен компартмент-синдром голени"],
+now:["Длительная инфляция низким давлением 3–5 мин","Наружная компрессия или манжета под контролем скопии"],
+next:["Не закрылась: стент-графт в бедренном сегменте, спираль в берцовой ветви","Протамин, если реваскуляризация завершена","Осмотр голени через 1, 3 и 6 ч"],
+no:["Тромбин внутриартериально только при полной изоляции сегмента: риск дистального тромбоза"],ru:[],we:[]},
+{id:"distal-embolus",s:"per",t:"Дистальная эмболия",u:1,sg:["slow","limb"],
+see:["Новый обрыв контраста ниже зоны работы","Хуже кровоток стопы"],
+now:["ACT, гепарин","Аспирация катетером с крупным просветом","Вазодилататор, если это спазм"],
+next:["Механическая тромбэктомия или локальный тромболизис","Неудача: хирургическая эмболэктомия"],
+prev:["Фильтр при атерэктомии, тромбе, единственной артерии оттока"],
+no:["Не завершать вмешательство при новой окклюзии единственной артерии стопы"],
+ru:[["Аспирация шприцем 50 мл через интродьюсер; нет эффекта за 30–60 мин: механическая тромбэктомия или тромболизис","УУР C, УДД 4","ali"],["Контрольная ангиография в конце","УУР C, УДД 4","ali"]],
+we:[["Аспирация и механическая тромбэктомия","ESVS IIa C","esvsl"],["Остаточный тромб: rt-PA 4–10 мг внутриартериально во время операции","без уровня","!esvsl"]]},
+{id:"per-dissection",s:"per",t:"Диссекция после баллона",u:2,sg:["slow","limb"],
+see:["Лоскут, замедление или обрыв кровотока","Смотреть в двух проекциях, ВСУЗИ при сомнении"],
+now:["Повторная длительная инфляция 3–5 мин низким давлением"],
+next:["Ограничивает кровоток или остаточный стеноз > 30 %: стент, лучше короткий","Не ограничивает: можно оставить"],no:["Не ставить стент в зоне ОБА и подколенного сгиба без необходимости"],ru:[],we:[]},
+{id:"compartment",s:"per",t:"Компартмент-синдром после реваскуляризации",u:1,sg:["swell","limb","lab"],
+see:["Боль сильнее ожидаемой, усиливается при пассивном растяжении","Напряжённая голень, онемение первого межпальцевого промежутка","Ишемия более 6 ч, рост КФК"],
+now:["Сосудистый хирург немедленно","Снять повязки, нога на уровне сердца","Калий, КФК, КЩС, диурез"],
+next:["Фасциотомия 4 футляров голени","Лечить гиперкалиемию и рабдомиолиз"],
+no:["Пульс на стопе не исключает диагноз","Не поднимать ногу выше сердца"],
+ru:[["Экстренная фасциотомия не менее 2, по возможности 4 футляров голени","УУР C, УДД 5","ali"],["Не позднее 2 ч после диагноза; разрезы не короче 15 см, рану оставить открытой","УУР C, УДД 5","ali"],["Ишемия IIB: профилактическая фасциотомия во время реваскуляризации","УУР C, УДД 5","ali"],["Рутинная профилактическая при низких степенях не рекомендуется","УУР C, УДД 5","ali"]],
+we:[["Лечение: фасциотомия; единого порога давления нет","ESVS 2020, класс не сверен","!esvsl"]],
+diff:"В предыдущей российской КР (2016, КР42) порогом было давление ≥ 20 мм рт. ст. В КР 2025 для верхней конечности указано > 30 мм рт. ст., для голени решение клиническое. Единого порога нет и у ESVS."},
+{id:"lysis-bleed",s:"per",t:"Кровотечение на катетерном тромболизисе",u:1,sg:["hypo","swell","neuro","lab"],
+see:["Гематома доступа, падение гемоглобина, новая головная боль","Серьёзные кровотечения у 8–10 %"],
+now:["Крупное: остановить тромболитик и гепарин","Компрессия, инфузия, кровь","Неврологические симптомы: КТ"],
+next:["Криопреципитат или транексамовая кислота по протоколу","Малое кровотечение: можно продолжить, взвесив пользу"],no:["Не вести тромболизис без мониторинга в палате интенсивной терапии"],
+ru:[["Крупное кровотечение: прекратить","УУР C, УДД 4","ali"],["Малое: можно продолжить после оценки риска","УУР C, УДД 4","ali"],["Непрерывная системная гепаринизация при катетерном тромболизисе не рекомендуется","УУР C, УДД 4","ali"],["Рутинное определение фибриногена не рекомендуется","УУР B, УДД 3","ali"]],
+we:[["Крупное кровотечение: прекратить","ESVS I C","esvsl"],["Малое: рассмотреть продолжение","ESVS IIa C","esvsl"],["Непрерывная терапевтическая гепаринизация не рекомендуется","ESVS III B","esvsl"],["Мониторинг жизненных функций, доступа и конечности","ESVS I C","esvsl"]]},
+{id:"reperfusion",s:"per",t:"Реперфузионный синдром",u:1,sg:["hypo","rhythm","lab","limb"],
+see:["Гиперкалиемия, ацидоз, аритмия, тёмная моча после восстановления кровотока"],
+now:["ЭКГ, калий, КЩС","Кальция глюконат, инсулин с глюкозой при гиперкалиемии","Инфузия под контролем диуреза"],
+next:["Диализ при рефрактерной гиперкалиемии или анурии","Осмотр на компартмент-синдром"],no:["Не реваскуляризировать нежизнеспособную конечность"],
+ru:[["При ишемии вследствие окклюзии аорты в полном объёме профилактика ишемии-реперфузии","УУР C, УДД 4","ali"],["Тотальная контрактура (IIIБ): реконструкция противопоказана, ампутация","комментарий","ali"]],we:[]},
+{id:"renal-perf",s:"per",t:"Перфорация или разрыв почечной артерии",u:1,sg:["hypo","leak"],
+see:["Боль в боку, гипотония, экстравазация","Проводник в паренхиме: субкапсулярная гематома через часы"],
+now:["Баллон на устье или место разрыва","Протамин, кровь"],next:["Ствол: стент-графт. Паренхима: селективная эмболизация","КТ через 6–24 ч"],prev:["Не выводить гидрофильный проводник в корковые ветви"],no:[],ru:[],we:[]},
+// ---------- ВЕНЫ
+{id:"ven-stent",s:"ven",t:"Миграция венозного стента",u:1,sg:["stuck","rhythm","hypo"],
+see:["Стент сместился в НПВ, правые отделы сердца или лёгочную артерию","Одышка, аритмия, боль"],
+now:["Сохранить проводник через стент","КТ и ЭхоКГ: положение, клапан, выпот"],next:["Извлечение петлёй через крупный интродьюсер или фиксация в НПВ","Повреждение клапана, перфорация: кардиохирургия"],
+prev:["Размер по ВСУЗИ, без недооценки диаметра и слишком короткого стента"],no:["Не тянуть развёрнутый стент через трикуспидальный клапан без хирурга"],ru:[],we:[]},
+{id:"ven-pe",s:"ven",t:"ТЭЛА при вмешательстве на венах",u:1,sg:["hypo","rhythm"],
+see:["Падение сатурации, тахикардия, гипотония","ЭхоКГ: расширен правый желудочек"],
+now:["Кислород, гепарин, норадреналин","Остановить фрагментацию тромба"],next:["Шок: системный тромболизис, катетерное лечение или эмболэктомия, ЭКМО"],no:["Не перегружать объёмом расширенный правый желудочек"],ru:[],we:[]},
+{id:"ivc-filter",s:"ven",t:"Осложнения кава-фильтра",u:3,sg:["stuck","late","limb"],
+see:["Наклон, перфорация стенки, перелом ножки, тромбоз НПВ"],
+now:["КТ до извлечения","Тромб в фильтре: антикоагуляция, отложить извлечение"],next:["Сложное извлечение: петля, щипцы, лазерный интродьюсер в опытном центре"],prev:["Назначать дату извлечения при имплантации"],no:["Не тянуть вросший фильтр силой"],
+ru:[],we:[["Рутинная установка фильтра при ГИТ не рекомендуется","ASH, сильная","ash"]]},
+{id:"hemolysis",s:"ven",t:"Гемолиз и брадикардия при реолитической тромбэктомии",u:2,sg:["rhythm","lab"],
+see:["Тёмная моча, рост калия и креатинина","Брадикардия во время работы у сердца"],
+now:["Остановить аспирацию: ритм обычно восстанавливается","Атропин","Инфузия, контроль калия и диуреза"],next:["Ограничить время работы по инструкции устройства"],no:["Не продолжать при макрогемоглобинурии"],ru:[],we:[]},
+// ---------- ЭМБОЛИЗАЦИИ
+{id:"nontarget",s:"emb",t:"Нецелевая эмболизация",u:1,sg:["limb","neuro","late","slow"],
+see:["Эмболизат уходит в нецелевую ветвь","Боль, ишемия органа или кожи"],
+now:["Остановить введение","Аспирация из катетера, вазодилататор","Ангиография зоны"],
+next:["Лечение по органу-мишени: эндоскопия при язве желудка, хирург при ишемии кишки"],
+prev:["Суперселективный микрокатетер, конусно-лучевая КТ, защитные спирали","Не вводить до полного стаза: избегать рефлюкса"],no:["Не промывать катетер, в котором остались частицы"],ru:[],we:[]},
+{id:"coil-migration",s:"emb",t:"Миграция спирали",u:2,sg:["stuck","slow"],
+see:["Спираль вышла в магистральную артерию или лёгочную артерию"],
+now:["ACT, петля-ловушка или биопсийные щипцы"],next:["Мелкая ветвь без ишемии: можно оставить","Магистральная артерия: удалить или прижать стентом"],prev:["Отделяемые спирали, якорная техника, размер на 20–30 % больше сосуда"],no:["Не проталкивать спираль дальше без плана"],ru:[],we:[]},
+{id:"pes",s:"emb",t:"Постэмболизационный синдром",u:3,sg:["late","lab"],
+see:["Боль, субфебрильная лихорадка, тошнота в первые 3–7 дней"],
+now:["Обезболивание, противорвотные, жаропонижающие, инфузия"],next:["Лихорадка после 7 дней, нарастающая боль, рост лейкоцитов: КТ, исключить абсцесс"],no:["Не объяснять синдромом перитонеальные симптомы"],ru:[],we:[]},
+{id:"abscess",s:"emb",t:"Абсцесс или некроз органа",u:2,sg:["late","lab"],
+see:["Высокая лихорадка, озноб через 1–4 недели","Печень: выше риск после билиодигестивного анастомоза или стента протока"],
+now:["Посевы, КТ с контрастом, антибиотики"],next:["Чрескожный дренаж","Миома: выделения с запахом и сепсис, гинеколог, возможна гистерэктомия"],prev:["Антибиотикопрофилактика в группе риска"],no:["Газ в зоне эмболизации в первые дни сам по себе не доказывает абсцесс"],ru:[],we:[]},
+{id:"spinal-emb",s:"emb",t:"Ишемия спинного мозга при эмболизации",u:1,sg:["neuro","limb"],
+see:["Слабость или онемение ног во время или после эмболизации бронхиальных, межрёберных, поясничных артерий"],
+now:["Прекратить","Поднять среднее АД, невролог, МРТ"],next:["Дренаж ликвора и реабилитация по решению консилиума"],prev:["Искать артерию Адамкевича («шпилька») до введения, частицы > 300–350 мкм"],no:["Не эмболизировать при видимой передней спинальной артерии из этого ствола"],ru:[],we:[]},
+{id:"glue-reflux",s:"emb",t:"Рефлюкс клея, приклеившийся катетер",u:2,sg:["stuck","slow"],
+see:["Клей или Onyx возвращается вдоль катетера","Микрокатетер приклеился"],
+now:["Остановить введение, аспирировать","Быстро удалить микрокатетер при NBCA; при Onyx медленная постоянная тяга"],next:["Не извлекается: оставить и отрезать у доступа, антиагреганты"],prev:["Катетер с отделяемым кончиком, промывание глюкозой 5 % для NBCA"],no:["Не тянуть рывком: риск разрыва сосуда"],ru:[],we:[]},
+// ---------- СИСТЕМНЫЕ
+{id:"anaphylaxis",s:"sys",t:"Анафилаксия на контраст",u:1,sg:["hypo","skin","rhythm"],
+see:["Крапивница, отёк гортани, бронхоспазм, гипотония в первые минуты","Гипотония может быть единственным признаком"],
+now:["Остановить контраст","Адреналин 0,5 мг в/м в середину бедра","Кислород, лёжа, ноги приподнять, быстрая инфузия"],
+next:["Повтор в/м через 5 мин","Две дозы без эффекта: адреналин в/в капельно под мониторингом","Триптаза, запись о препарате в карту и выписку"],
+dose:[["Адреналин в/м","0,01 мг/кг, не больше 0,5 мг","повтор через 5 мин"],["Адреналин в/в","1 мг в 100 мл NaCl 0,9 %, 0,5–1 мл/кг/ч","после 2 доз в/м"],["Инфузия","500–1000 мл; при гипотонии 1000–2000 мл","при ХСН ≤ 250 мл за 5–10 мин"],["Сальбутамол","2,5 мг через небулайзер","при бронхоспазме"]],
+no:["Не начинать с гормонов и антигистаминных","Не поднимать и не сажать пациента резко","Не вводить адреналин в/в болюсом вне остановки кровообращения"],
+ru:[["Адреналин в/м 0,01 мг/кг, максимум 0,5 мг","УУР C, УДД 5","ana"],["Место: передне-боковая поверхность бедра","УУР B, УДД 2","ana"],["Метилпреднизолон 50–100 мг или гидрокортизон 200 мг в/в","УУР C, УДД 5","ana"],["Антигистаминные после стабилизации АД при кожных проявлениях: клемастин 2 мг или хлоропирамин 20 мг","УУР C, УДД 5","ana"],["Триптаза через 15 мин – 3 ч и после выздоровления","УУР C, УДД 5","ana"],["Наблюдение в реанимации не менее 24 ч","без уровня","ana"]],
+we:[["Повтор в/м через 5 мин; две дозы без эффекта: рефрактерная, низкодозная инфузия адреналина","RCUK","rcuk"],["Гормоны рутинно не рекомендуются, только при рефрактерной реакции или астме","RCUK","rcuk"],["Антигистаминные: третья линия, только для кожи","RCUK","rcuk"],["Наблюдение: 2, 6 или 12 ч по риску","RCUK","rcuk"],["Триптаза через 1–4 ч и не раньше 24 ч после исчезновения симптомов","ESUR","esur25"]],
+diff:"Гормоны: российская КР 2025 рекомендует их всем взрослым после адреналина, RCUK 2021 рутинно не рекомендует. Наблюдение: 24 ч в реанимации в РФ, от 2 до 12 ч по риску в Великобритании. Адреналин первым и та же доза: расхождений нет."},
+{id:"contrast-history",s:"sys",t:"Реакция на контраст в прошлом",u:3,sg:["skin"],
+see:["Уточнить препарат, тяжесть, время появления","Поздние реакции: сыпь через часы и дни"],
+now:["Выбрать другой контраст, лучше после аллергопроб","Готовность к анафилаксии в операционной"],
+next:["Умеренная и тяжёлая реакция: аллерголог","Экстренно и препарат неизвестен: премедикация как запасной вариант"],no:["Не полагаться на премедикацию вместо замены препарата","Аллергия на йод или морепродукты сама по себе не противопоказание"],
+ru:[],we:[["Замена препарата эффективнее премедикации; рутинная премедикация не рекомендуется","ESUR 2025","esur25"],["Экстренно, препарат неизвестен: преднизолон 50 мг и клемастин 2 мг в/в не позже чем за 30 мин","ESUR 2025, необязательно","esur25"]]},
+{id:"vagal",s:"sys",t:"Вагусная реакция",u:1,sg:["rhythm","hypo"],
+see:["Брадикардия с гипотонией, бледность, тошнота","Часто при пункции, компрессии, удалении интродьюсера"],
+now:["Ослабить компрессию, приподнять ноги","Атропин 0,5–1 мг в/в, повторять до 3 мг","Инфузия"],next:["Не проходит за минуты: искать кровотечение и тампонаду"],no:["Не вводить атропин меньше 0,5 мг: возможна парадоксальная брадикардия"],ru:[],we:[]},
+{id:"vf",s:"sys",t:"ФЖ или ЖТ без пульса",u:1,sg:["rhythm","hypo"],
+see:["Чаще после инъекции в ПКА, при вклинении катетера, реперфузии"],
+now:["Дефибрилляция немедленно","Вывести катетер из устья, СЛР","Мониторируемая ФЖ на столе: до трёх разрядов подряд"],
+next:["Адреналин и амиодарон по алгоритму СЛР","Искать причину: окклюзия, диссекция, калий","Рефрактерная: механическая СЛР, ЭКМО"],
+prev:["Не вводить контраст при демпфированной или желудочковой кривой давления"],no:["Не откладывать разряд ради интубации"],ru:[],we:[]},
+{id:"aki",s:"sys",t:"Постконтрастное ОПП",u:3,sg:["lab"],
+see:["Рост креатинина ≥ 26,5 мкмоль/л или в 1,5 раза за 48–72 ч","Риск: рСКФ < 45 при внутриартериальном введении с первым прохождением через почки, < 30 в остальных случаях"],
+now:["Объём контраста / рСКФ < 3,7","Гидратация в группе риска","Отменить НПВП и другие нефротоксичные препараты"],
+next:["Креатинин через 48 ч","Метформин возобновить, если функция не изменилась","Рост дольше недели, эозинофилия, синие пальцы: думать о холестериновой эмболии"],
+no:["Не откладывать экстренную реваскуляризацию ради гидратации","Не проводить диализ для удаления контраста"],
+ru:[["Умеренная и тяжёлая ХБП: изотонический NaCl, минимум низко- или изоосмолярного контраста","ЕОК IIa B (УУР A, УДД 2)","stemi"],["Контраст > 100 мл: 1 мл/кг/ч за 12 ч до и не менее 24 ч после; ФВ ≤ 35 % или ХСН выше II ФК: 0,5 мл/кг/ч","комментарий","stemi"],["Сахарный диабет: учитывать более высокий риск","ЕОК I C (УУР B, УДД 2)","stemi"],["Метформин до КГ/ЧКВ отменить; если отложить нельзя, следить за функцией почек","комментарий","nste"]],
+we:[["Первое прохождение через почки: бикарбонат 1,4 % 3 мл/кг/ч за 1 ч, затем 1 мл/кг/ч 4–6 ч","ESUR","esur"],["Или NaCl 0,9 % 1 мл/кг/ч 3–4 ч до и 4–6 ч после","ESUR","esur"],["Метформин: рСКФ > 30, нет ОПП, венозное введение или второе прохождение: продолжать","ESUR","esur"],["рСКФ < 30, первое прохождение через почки или ОПП: отменить с момента введения, вернуть через 48 ч при стабильной функции","ESUR","esur"]],
+diff:"Метформин: в российских КР по ОКС его советуют отменять до КГ/ЧКВ. ESUR отменяет с момента введения контраста и только при рСКФ < 30, первом прохождении через почки или ОПП. Гидратация в РФ дольше (12 ч до и 24 ч после), у ESUR короче (3–4 ч до и 4–6 ч после)."},
+{id:"hit",s:"sys",t:"Гепарин-индуцированная тромбоцитопения",u:2,sg:["lab","limb","slow"],
+see:["Тромбоциты упали более чем на 50 % на 5–10-й день, раньше при недавнем гепарине","Новый тромбоз на гепарине","Шкала 4T"],
+now:["4T средняя или высокая: отменить весь гепарин, включая промывки","Начать негепариновый антикоагулянт","Антитела к PF4-гепарину"],
+next:["ЧКВ: бивалирудин","Варфарин только после восстановления тромбоцитов"],no:["Не переливать тромбоциты без кровотечения","Не переходить на НМГ"],
+ru:[],we:[["Оценка по 4T, отмена гепарина при средней и высокой вероятности","ASH, сильная","ash"],["Аргатробан, бивалирудин, данапароид, фондапаринукс или ПОАК","ASH, условная","ash"],["ЧКВ при острой ГИТ: бивалирудин","ASH, условная","ash"]]},
+{id:"last",s:"sys",t:"Токсичность местного анестетика",u:1,sg:["neuro","rhythm","hypo"],
+see:["Металлический вкус, шум в ушах, возбуждение, судороги","Затем аритмия и остановка"],
+now:["Прекратить введение, позвать помощь","Кислород 100 %, проходимость дыхательных путей","Судороги: бензодиазепин","Липидная эмульсия 20 %: болюс 1,5 мл/кг за 1 мин"],
+next:["Инфузия 0,25 мл/кг/мин, при гипотонии 0,5 мл/кг/мин","Повторить болюс дважды через 5 мин","Наблюдение 12–24 ч"],
+no:["Пропофол не заменяет липидную эмульсию","Не применять лидокаин, вазопрессин, бета-блокаторы и антагонисты кальция"],
+ru:[["Болюс 1,5 мл/кг, инфузия 0,25 мл/кг/мин, повтор до 2 раз; максимум 8 мл/кг","методические рекомендации","far"],["Адреналин малыми дозами, болюс 5–10 мкг/кг","методические рекомендации","far"]],
+we:[["Болюс 1,5 мл/кг за 1 мин, инфузия 0,25 мл/кг/мин; наблюдение 12–24 ч","ASRA 2020 (по разбору случая)","asra"]],
+diff:"Доза адреналина: в российских рекомендациях болюс до 5–10 мкг/кг. ASRA советует не больше 1 мкг/кг, но первоисточник ASRA я не открывал: сверьте перед протоколом."},
+{id:"cerebral-air",s:"sys",t:"Воздушная эмболия мозга или вен",u:1,sg:["neuro","hypo","rhythm"],
+see:["Внезапный дефицит, судороги, потеря сознания после инъекции или через открытый венозный интродьюсер","КТ: воздух, но его отсутствие не исключает диагноз"],
+now:["Перекрыть вход воздуха, кислород 100 %","Венозная: на левый бок, голова ниже. Артериальная: на спине","Поддержка кровообращения"],
+next:["Артериальная с дефицитом: гипербарическая оксигенация, лучше в первые 4–6 ч","Искать открытое овальное окно"],no:["Не опускать голову надолго при артериальной эмболии: усиливается отёк мозга","Недренированный пневмоторакс: противопоказание к барокамере"],
+ru:[],we:[["Кислород 100 %; барокамера при неврологическом дефиците, лучше в первые 4–6 ч","без класса","air"],["Убедительных данных в пользу одного положения тела нет","обзор","air"]]},
+{id:"cholesterol",s:"sys",t:"Холестериновая эмболия",u:2,sg:["limb","lab","late"],
+see:["Синие пальцы при сохранном пульсе, мраморность кожи","Ступенчатый рост креатинина через недели, эозинофилия"],
+now:["Осмотр стоп, глазного дна, анализ мочи","Обезболивание, уход за кожей"],next:["Статин, антиагрегант, избегать новых катетеризаций","Диализ по показаниям"],prev:["Обмен катетеров по длинному проводнику, лучевой доступ при «лохматой» аорте"],no:["Не списывать на контрастное ОПП, если креатинин растёт дольше недели"],
+ru:[],we:[["Распространённая «лохматая» аорта: рассмотреть интенсивную терапию статином перед вмешательством","ESVS IIb","esvst"]]},
+{id:"radiation",s:"sys",t:"Лучевое поражение кожи",u:3,sg:["skin","late"],
+see:["Эритема, зуд, язва на спине через 2–10 недель после долгой процедуры"],
+grade:[["< 2 Гр","эффектов не ожидается","Информировать не обязательно"],["2–5 Гр","возможна проходящая эритема","Предупредить пациента"],["5–10 Гр","эритема, эпиляция","Самоосмотр со 2-й по 10-ю неделю"],["10–15 Гр","длительные изменения, некроз","Врачебное наблюдение"],["> 15 Гр","изъязвление, некроз","Обязательное наблюдение"]],
+now:["Записать дозу в протокол, показать пациенту место на спине"],next:["Дерматолог или хирург, знающий о дозе"],
+prev:["Менять проекцию, коллимация, низкая частота кадров, стол выше"],no:["Не делать биопсию без необходимости: незаживающая рана"],
+ru:[],we:[["Порог наблюдения: 3 Гр на коже, 5 Гр в референсной точке, 500 Гр·см² или 60 мин скопии","NCRP 168","skin"]]},
+{id:"protamine-reaction",s:"sys",t:"Реакция на протамин",u:1,sg:["hypo","skin"],
+see:["Гипотония, бронхоспазм, лёгочная гипертензия сразу после введения","Риск: НПХ-инсулин, аллергия на рыбу, прежний протамин"],
+now:["Остановить протамин","Адреналин как при анафилаксии, кислород, инфузия"],next:["Правожелудочковая недостаточность: ингаляционные вазодилататоры, ЭКМО"],prev:["Вводить медленно, не быстрее 5 мг/мин"],no:["Не вводить больше 50 мг одномоментно"],ru:[],we:[["Максимум 50 мг","без класса","eij"]]},
+{id:"sedation",s:"sys",t:"Угнетение дыхания при седации",u:1,sg:["hypo","rhythm","neuro"],
+see:["Капнография: урежение дыхания раньше падения сатурации"],
+now:["Разбудить, открыть дыхательные пути, кислород, вентиляция мешком","Опиоид: налоксон 0,1–0,4 мг в/в дробно","Бензодиазепин: флумазенил 0,2 мг в/в"],next:["Анестезиолог; наблюдать дольше действия антидота"],no:["Флумазенил не вводить при судорогах и длительном приёме бензодиазепинов"],ru:[],we:[]}
+];
+const KIT=[["Устройства",["Стент-графты: коронарные и периферические нужных размеров","Баллон для тампонады, в том числе перфузионный; баллоны большого диаметра для подвздошных артерий и аорты","Петля-ловушка, лучше двух размеров","Микрокатетер, спирали, жир или желатиновая губка","Аспирационный катетер","Удлинитель гайда","Набор для перикардиоцентеза","Временный электрокардиостимулятор","Дефибриллятор, УЗИ и ЭхоКГ в операционной"]],["Препараты",["Протамин","Адреналин, норадреналин, атропин","Верапамил, нитроглицерин, аденозин","Нитропруссид, если есть","Ингибитор IIb/IIIa","Липидная эмульсия 20 %","Тромбин для ложной аневризмы","Налоксон и флумазенил"]],["Люди",["Кардиохирург, сосудистый хирург, нейрохирург: известно, кому звонить","Анестезиолог доступен","Кровь: группа определена, банк крови предупреждён при высоком риске"]]];
+const LOG=[
+["Исправлено","Анафилаксия","Гормоны и антигистаминные больше не названы одной «второй линией»: в РФ и Великобритании правила разные, они разведены."],
+["Исправлено","Метформин","Вместо «пауза при сниженной СКФ» указаны точные условия ESUR и отдельно правило российских КР."],
+["Исправлено","Забрюшинная гематома","КТ только стабильному. Нестабильному сразу ангиография с другого доступа."],
+["Исправлено","No-reflow","Верапамил, нитропруссид и никардипин помечены как запрещённые при гипотонии; добавлены дозы и ограничения."],
+["Исправлено","Перфорация бедренной и берцовой артерии","Тромбин внутриартериально ограничен полной изоляцией сегмента: иначе возможен дистальный тромбоз."],
+["Уточнено","Коронарная перфорация","Время инфляции 5–10 мин, доза протамина, запрет вводить его при инструментах в артерии."],
+["Уточнено","Окклюзия лучевой артерии","Гепарин ≥ 75 ЕД/кг, компрессия ≤ 120 мин, НМГ 1–4 недели."],
+["Уточнено","Гиперперфузия","Какие препараты выбирать и почему избегать вазодилататоров."],
+["Уточнено","Компартмент-синдром","Срок не позднее 2 ч и число футляров по КР 2025 года."],
+["Добавлено","Новые разделы","ТИАК, аорта и стент-графты, вены."],
+["Добавлено","Новые осложнения","Застрявший бур, отрыв проводника, деформация стента, шок, АД после тромбэктомии, кровоизлияние, разрыв аневризмы, эндолики, ишемия спинного мозга, ГИТ, токсичность анестетика, лучевое поражение и другие."]
+];
+
+
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const st={tab:'list',sec:'',sig:'',u:'',reg:'both',q:'',ck:[],calc:{}};
+try{st.reg=localStorage.getItem('osl-reg')||'both'}catch{}
+const U={1:'минуты',2:'часы',3:'планово'},plain=s=>s.toLowerCase().replaceAll('ё','е');
+const secName=k=>SEC.find(s=>s[0]==k)[1];
+for(const d of D)d.x=plain([d.t,secName(d.s),d.see,d.now,d.next,d.no,d.prev||'',d.dose||'',d.grade||'',d.ru.map(r=>r[0]),d.we.map(r=>r[0]),d.diff||'',d.alert||''].flat(3).join(' '));
+const plural=(n,a,b,c)=>n%10==1&&n%100!=11?a:n%10>1&&n%10<5&&(n%100<10||n%100>20)?b:c;
+function map(){const N=[['neuro',184,60,'Сонные и мозговые',-14],['valve',236,176,'ТИАК',14],['cor',168,206,'Коронарные',-14],['aorta',200,268,'Аорта',-14],['emb',150,310,'Эмболизации',-14],['rad',318,330,'Лучевой доступ',0],['fem',156,420,'Бедренный доступ',-14],['per',146,490,'Ноги и таз',-14],['ven',262,440,'Вены',14]];
+const a='var(--ru)',v='var(--eu)',n=k=>D.filter(d=>d.s==k).length;
+$('#map').innerHTML=`<svg viewBox="0 0 440 530" role="group" aria-label="Схема сосудов: выберите участок"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="${v}" stroke-width="7"><path d="M222 60L222 130L262 190L262 440L240 512"/><path d="M262 236L284 204M262 236L290 224" stroke-width="5"/></g><g stroke="${a}"><path stroke-width="12" d="M200 190Q200 150 222 152Q246 154 240 180M200 190L200 372"/><path stroke-width="7" d="M160 104L160 128L204 158M160 104L184 60L200 42M200 206L168 206L152 236"/><path stroke-width="6" d="M232 154L312 158L334 250L318 330L322 352M200 306L250 318M200 294L150 310M200 372L156 420L146 490L142 518M200 372L236 412L236 470"/></g></g>${N.map(([k,x,y,t,dx])=>{const c=k=='ven'?v:a,e=dx<0,m=!dx;return`<g class="nd" role="button" tabindex="0" data-node="${k}" style="color:${c}" aria-label="${t}, осложнений: ${n(k)}"><rect x="${e?x-150:m?x-55:x-12}" y="${y-20}" width="${m?110:162}" height="${m?64:40}" fill="transparent"/><circle cx="${x}" cy="${y}" r="9" stroke="${c}"/><text x="${x+dx}" y="${m?y+42:y+5}" text-anchor="${e?'end':m?'middle':'start'}" stroke="var(--bg)" stroke-width="5" paint-order="stroke">${t}</text></g>`}).join('')}</svg>`}
+const seg=(k,o)=>o.map(([v,t])=>`<button data-set="${k}" data-v="${v}" aria-pressed="${st[k]==v}">${t}</button>`).join('');
+const li=a=>a.map(x=>`<li>${esc(x)}</li>`).join('');
+function rec([t,g,k]){const un=k[0]=='!',s=SRC[k.replace('!','')];return`<div class="r"><p>${esc(t)}</p><footer><b>${esc(g)}</b> · <a href="${esc(s[1])}">${esc(s[0])}</a>${un?'<span class="f x">сверить с оригиналом</span>':''}</footer></div>`}
+function pan(c,t,a,e){return`<section class="pan ${c}"><h4>${t}</h4>${a.length?a.map(rec).join(''):`<p class="none">${e}</p>`}</section>`}
+function card(d){const R=st.reg!='we',E=st.reg!='ru';
+return`<details class="t" id="${d.id}"><summary><span>${esc(d.t)}</span><span class="tag u${d.u}">${U[d.u]}</span><span class="cnt">${d.ru.length?'РФ: '+d.ru.length:'РФ: нет'} · ${d.we.length?'Европа и США: '+d.we.length:'Европа и США: нет'}</span></summary>
+<div class="flow"><section><h4>Распознать</h4><ul>${li(d.see)}</ul></section><section class="go"><h4>Сразу</h4><ol>${li(d.now)}</ol></section><section><h4>Дальше</h4><ul>${li(d.next)}</ul></section></div>
+${d.grade?`<h4 class="sub">Классы и тактика</h4><table>${d.grade.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table>`:''}
+${d.dose?`<h4 class="sub">Дозы</h4><table>${d.dose.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table>`:''}
+${d.alert?`<p class="note"><b>Когда нужна хирургия</b>${esc(d.alert.join('. '))}</p>`:''}
+${d.no.length?`<div class="no"><h4>Не делать</h4><ul>${li(d.no)}</ul></div>`:''}
+${d.prev?`<p class="note"><b>Профилактика</b>${esc(d.prev.join('. '))}.</p>`:''}
+<div class="two${R&&E?'':' one'}">${R?pan('R','Россия',d.ru,'В просмотренных российских документах отдельной рекомендации не нашлось. Общая схема выше опирается на практику и обзоры.'):''}${E?pan('E','Европа и США',d.we,'Отдельная рекомендация не проверена. Общая схема выше опирается на практику.'):''}</div>
+${d.diff&&st.reg=='both'?`<p class="note"><b>Расхождение</b>${esc(d.diff)}</p>`:''}</details>`}
+const hit=(d,skip)=>(skip=='sec'||!st.sec||d.s==st.sec)&&(!st.sig||d.sg.includes(st.sig))&&(!st.u||d.u==st.u)&&plain(st.q).split(/\s+/).every(w=>d.x.includes(w));
+function rows(){const F=D.filter(d=>hit(d)),open=new Set([...document.querySelectorAll('details.t[open]')].map(e=>e.id));
+$('#side').innerHTML=[['','Все разделы'],...SEC].map(([k,t])=>`<button data-set="sec" data-v="${k}" aria-pressed="${st.sec==k}">${t}<span>${D.filter(d=>(!k||d.s==k)&&hit(d,'sec')).length}</span></button>`).join('');
+const sg=SIG.find(s=>s[0]==st.sig),act=st.sig||st.sec||st.u||st.q;
+$('#rows').innerHTML=(act?`<p>${F.length} ${plural(F.length,'осложнение','осложнения','осложнений')}${sg?`. Признак: ${sg[1].toLowerCase()}`:''}. <button class="lk" data-reset="1">Сбросить фильтры</button></p>`:'')+(F.length?SEC.filter(s=>F.some(d=>d.s==s[0])).map(([k,t])=>`<h3 class="sec">${t}</h3>`+F.filter(d=>d.s==k).sort((a,b)=>a.u-b.u).map(card).join('')).join(''):'<p class="empty">Ничего не найдено. Измените запрос или сбросьте фильтры.</p>');
+for(const id of open){const e=document.getElementById(id);if(e)e.open=true}
+if(F.length==1)$('#rows details').open=true}
+function list(){$('#main').innerHTML=`<div class="bar"><label class="vh" for="q">Поиск осложнения</label><input id="q" type="search" placeholder="Поиск: протамин, no-reflow, бур" value="${esc(st.q)}"><div class="seg" role="group" aria-label="Рекомендации">${seg('reg',[['both','Обе'],['ru','РФ'],['we','Европа и США']])}</div><div class="seg" role="group" aria-label="Срочность">${seg('u',[['','Все'],['1','Минуты'],['2','Часы'],['3','Планово']])}</div></div><div class="lay"><aside class="side" id="side" aria-label="Бассейны"></aside><div id="rows"></div></div>`;rows()}
+const num=(id,l,s)=>`<label for="${id}">${l}<input type="number" inputmode="decimal" min="0" step="${s||1}" id="${id}" value="${esc(st.calc[id]||'')}"></label>`;
+function calc(){$('#main').innerHTML=`<div class="view"><h2>Калькуляторы доз</h2><p>Поля пустые, пока вы не введёте данные своего пациента. Перед введением пусть дозу перепроверит второй человек.</p><button class="btn" data-clear="1">Очистить поля</button><div class="sc">
+<section><h3>Анафилаксия: адреналин</h3>${num('c-w','Вес, кг')}<div class="out" id="o-epi"></div></section>
+<section><h3>Протамин</h3>${num('c-h','Гепарин, который ещё действует, ЕД',100)}<div class="out" id="o-pro"></div></section>
+<section><h3>Липидная эмульсия 20 %</h3>${num('c-lw','Вес, кг')}<div class="out" id="o-lip"></div></section>
+<section><h3>Предельный объём контраста</h3>${num('c-g','рСКФ, мл/мин/1,73 м²')}<div class="out" id="o-con"></div></section>
+<section><h3>Гидратация</h3>${num('c-hw','Вес, кг')}<label for="c-ef">ФВ ≤ 35 % или ХСН выше II ФК<select id="c-ef"><option value="0">нет</option><option value="1"${st.calc['c-ef']=='1'?' selected':''}>да</option></select></label><div class="out" id="o-hyd"></div></section>
+</div></div>`;run()}
+function run(){const v=(id,lo,hi)=>{const s=$('#'+id).value,x=+s;return s===''?null:x>=lo&&x<=hi?x:NaN},f=(x,d=1)=>x.toLocaleString('ru-RU',{maximumFractionDigits:d}),put=(o,x,h,e)=>{$(o).innerHTML=x===null?'Введите значение.':Number.isNaN(x)?e:h(x)};
+const W='Проверьте вес: допустимо от 30 до 250 кг. Для детей этот расчёт не предназначен.';
+put('#o-epi',v('c-w',30,250),w=>`<strong>${f(Math.min(.5,w*.01),2)} мг в/м</strong>0,01 мг/кг, не больше 0,5 мг (раствор 1 мг/мл). Повтор через 5 мин. После двух доз без эффекта: 1 мг в 100 мл NaCl 0,9 %, скорость ${f(w*.5)}–${f(w)} мл/ч под мониторингом.`,W);
+put('#o-pro',v('c-h',100,50000),h=>`<strong>${f(Math.min(50,h/100))} мг</strong>1 мг на 100 ЕД, не больше 50 мг за введение, медленно. Считайте только остаточный гепарин и сверяйте с ACT. В коронарных артериях не должно быть инструментов.`,'Введите от 100 до 50 000 ЕД.');
+put('#o-lip',v('c-lw',30,250),w=>`<strong>${f(w*1.5,0)} мл за 1 мин</strong>Затем ${f(w*.25)} мл/мин, при гипотонии ${f(w*.5)} мл/мин. Болюс можно повторить дважды через 5 мин. Максимум ${f(w*8,0)} мл (8 мл/кг, российские методические рекомендации).`,W);
+put('#o-con',v('c-g',5,150),g=>`<strong>${f(Math.floor(g*3.7),0)} мл</strong>Отношение объёма к рСКФ меньше 3,7 (КР по ОКС, 2024). Это верхняя граница, а не цель.`,'Введите рСКФ от 5 до 150.');
+put('#o-hyd',v('c-hw',30,250),w=>{const k=$('#c-ef').value=='1'?.5:1;return`<strong>${f(w*k,0)} мл/ч NaCl 0,9 %</strong>Россия: ${f(k)} мл/кг/ч за 12 ч до и не менее 24 ч после, если контраста больше 100 мл. ${k==1?`Европа (ESUR): 1 мл/кг/ч 3–4 ч до и 4–6 ч после, то есть ${f(w,0)} мл/ч.`:'Европа (ESUR): при тяжёлой сердечной недостаточности объём подбирают индивидуально.'}`},W)}
+function kit(){let i=0;const n=KIT.flatMap(k=>k[1]).length;$('#main').innerHTML=`<div class="view"><h2>Что должно быть под рукой</h2><p>Проверить до начала сложного вмешательства. <b id="ckn">${st.ck.length} из ${n}</b></p><button class="btn" data-ckreset="1">Сбросить отметки</button><div class="sc">${KIT.map(([t,a])=>`<section><h3>${t}</h3>${a.map(x=>{const k=i++;return`<div class="ck-w"><label class="ck" style="display:flex" for="k${k}"><input type="checkbox" id="k${k}" data-ck="${k}"${st.ck.includes(k)?' checked':''}><span>${esc(x)}</span></label></div>`}).join('')}</section>`).join('')}</div></div>`}
+function log(){const df=D.filter(d=>d.diff),un=D.flatMap(d=>d.we.concat(d.ru).filter(r=>r[2][0]=='!').map(r=>[d,r]));$('#main').innerHTML=`<div class="view"><h2>Что изменено в исходном справочнике</h2><ul class="au">${LOG.map(([a,b,c])=>`<li><b>${a}: ${esc(b)}</b>${esc(c)}</li>`).join('')}</ul><h2>Где Россия, Европа и США расходятся</h2><ul class="au">${df.map(d=>`<li><b>${esc(d.t)}</b>${esc(d.diff)}<br><button class="lk" data-go="${d.id}">Открыть осложнение</button></li>`).join('')}</ul><h2>Что сверить с оригиналом</h2><ul class="au">${un.map(([d,r])=>`<li><b>${esc(d.t)}</b>${esc(r[0])}: ${esc(r[1])}. ${esc(SRC[r[2].slice(1)][0])}</li>`).join('')}<li><b>Российские документы</b>Полные тексты по инсульту (814_1), стенозу сонных артерий (раздел лечения) и осложнениям ОКС открыть не удалось. Сверьте их на cr.minzdrav.gov.ru.</li></ul></div>`}
+function src(){const g=(k,t)=>`<h2>${t}</h2><ul class="au">${Object.values(SRC).filter(s=>s[2]==k).map(s=>`<li><a href="${esc(s[1])}">${esc(s[0])}</a>${s[3]?'':'<span class="f x">оригинал не открыт</span>'}</li>`).join('')}</ul>`;$('#main').innerHTML=`<div class="view">${g('ru','Россия')}${g('eu','Европа')}${g('us','США и международные')}<p>Классификация Dunning: Catheter Cardiovasc Interv 2000. Шкала EASY: Bertrand O.F. и соавт., Circulation 2006. Обе перенесены из исходного справочника.</p></div>`}
+const TABS=[['list','Осложнения',list],['calc','Калькуляторы доз',calc],['kit','Под рукой',kit],['log','Что изменено',log],['src','Источники',src]];
+function draw(){$('#tabs').innerHTML=TABS.map(([k,t])=>`<button data-tab="${k}"${st.tab==k?' aria-current="page"':''}>${t}</button>`).join('');$('#sigs').innerHTML=SIG.map(([k,t])=>`<button data-sig="${k}" aria-pressed="${st.sig==k}">${t}</button>`).join('');TABS.find(t=>t[0]==st.tab)[2]()}
+const toList=()=>$('nav').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+function go(id){Object.assign(st,{tab:'list',sec:'',sig:'',u:'',q:''});draw();const e=document.getElementById(id);if(e){e.open=true;e.scrollIntoView()}}
+function node(e){const n=e.target.closest('[data-node]');if(!n)return;Object.assign(st,{tab:'list',sec:n.dataset.node,sig:'',u:'',q:''});draw();toList()}
+$('#map').addEventListener('click',node);$('#map').addEventListener('keydown',e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();node(e)}});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const x=b.dataset;
+if(x.tab){st.tab=x.tab;draw()}
+else if(x.sig){const on=st.sig!=x.sig;Object.assign(st,{sig:on?x.sig:'',tab:'list',sec:'',u:'',q:''});draw();if(on)toList()}
+else if(x.set){st[x.set]=x.v;if(x.set=='reg')try{localStorage.setItem('osl-reg',x.v)}catch{}
+document.querySelectorAll(`.seg [data-set=${x.set}]`).forEach(q=>q.setAttribute('aria-pressed',q.dataset.v==x.v));rows()}
+else if(x.reset){Object.assign(st,{sec:'',sig:'',u:'',q:''});draw()}
+else if(x.go)go(x.go);
+else if(x.clear){st.calc={};calc()}
+else if(x.ckreset){st.ck=[];kit()}});
+document.addEventListener('input',e=>{const t=e.target;if(t.id=='q'){st.q=t.value.trim();rows()}else if(t.id.startsWith('c-')){st.calc[t.id]=t.value;run()}else if(t.dataset.ck){const k=+t.dataset.ck;st.ck=t.checked?[...st.ck,k]:st.ck.filter(i=>i!=k);$('#ckn').textContent=`${st.ck.length} из ${KIT.flatMap(k=>k[1]).length}`}
+window.claude?.hot?.snapshot?.(()=>st)});
+document.addEventListener('toggle',e=>{if(e.target.matches?.('details.t')&&e.target.open)history.replaceState(null,'','#'+e.target.id)},true);
+const byHash=()=>{const h=location.hash.slice(1);if(D.some(d=>d.id==h)&&!document.getElementById(h)?.open)go(h)};
+addEventListener('hashchange',byHash);
+const start=s=>{if(s&&s.tab)Object.assign(st,s);map();draw();byHash()};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+
+}</script></body></html>
