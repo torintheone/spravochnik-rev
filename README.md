@@ -12,7 +12,7 @@ Android-приложение для эндоваскулярного хирур�
 
 ## Веб-версия
 
-https://torintheone.github.io/spravochnik-rev/ (работает, когда в настройках включён GitHub Pages: ветка `main`, папка `/docs`).
+https://torintheone.github.io/spravochnik-rev/
 
 После первого открытия работает без интернета. На телефоне её можно добавить на экран «Домой», в том числе на iPhone.
 
